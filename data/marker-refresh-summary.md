@@ -1,7 +1,7 @@
 # Marker Refresh Summary
 
-- Official markers scanned: 1395
-- Wiki cave rows parsed: 230
+- Official markers scanned: 1398
+- Wiki cave rows parsed: 233
 - Wiki mini-quest rows parsed: 145
 - Supplemental markers added: 23
 - Existing fast-travel coordinates aligned: 22

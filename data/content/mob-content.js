@@ -10,11 +10,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-aberrated-lutho-citizen": {
-    "summary": "Aberrated Lutho Citizen drops 3 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Doom Stone\n• Sludge Parasite\n• Toxic Lumps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [894, 108, -882] radius 40\n• [1021, 125, -1053] radius 37",
+    "summary": "Aberrated Lutho Citizen drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Toxic Lumps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [894, 108, -882] radius 40\n• [1021, 125, -1053] radius 37",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AberratedLuthoCitizen.png/100px-AberratedLuthoCitizen.png?d2db1b",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Doom%20Stone",
+    "sourceUrl": "https://wynncraft.com/item/Toxic%20Lumps",
     "tutorials": []
   },
   "mob-aberration": {
@@ -138,8 +138,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-amoral-miner": {
-    "summary": "Amoral Miner drops 1 ingredient across 12 mapped spawn points.",
-    "explanation": "Drops\n• Strange Geode\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [798, 30, -1174] radius 6\n• [799, 29, -1163] radius 6\n• [811, 29, -1148] radius 8\n• [819, 32, -1195] radius 8\n• [840, 30, -1216] radius 8\n• [780, 34, -1196] radius 3\n• [745, 31, -1227] radius 3\n• [703, 31, -1215] radius 4\n• [754, 31, -1192] radius 1\n• [802, 29, -1148] radius 1\n• [787, 29, -1150] radius 1\n• [830, 30, -1195] radius 5",
+    "summary": "Amoral Miner drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Strange Geode\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [703, 31, -1215] radius 4\n• [754, 31, -1192] radius 1\n• [802, 29, -1148] radius 1\n• [787, 29, -1150] radius 1\n• [830, 30, -1195] radius 5\n• [840, 30, -1216] radius 8\n• [780, 34, -1196] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AmoralMiner.png/100px-AmoralMiner.png?e441bb",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Strange%20Geode",
@@ -250,8 +250,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-aquifer-silkworm": {
-    "summary": "Aquifer Silkworm drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Mashed Insect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1743, 20, -5468] radius 8",
+    "summary": "Aquifer Silkworm drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Mashed Insect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1736, 43, -5591] radius 6\n• [-1748, 19, -5552] radius 8",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Mashed%20Insect",
@@ -274,24 +274,24 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-astrochelys": {
-    "summary": "Astrochelys drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Turtle Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1713, 8, -3154] radius 9\n• [-1713, 9, -3154] radius 11\n• [-1800, 51, -3087] radius 5",
+    "summary": "Astrochelys drops 1 ingredient across 25 mapped spawn points.",
+    "explanation": "Drops\n• Turtle Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 25 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1695, 62, -2994] radius 10\n• [-1709, 58, -3004] radius 10\n• [-1726, 63, -2905] radius 10\n• [-1723, 63, -2921] radius 10\n• [-1678, 68, -2883] radius 10\n• [-1689, 68, -2874] radius 10\n• [-1556, 69, -2802] radius 10\n• [-1541, 69, -2816] radius 10\n• [-1454, 72, -2874] radius 10\n• [-1463, 72, -2882] radius 10\n• [-1774, 70, -2843] radius 3\n• [-1768, 70, -2831] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Astrochelys.png/100px-Astrochelys.png?23b9d7",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Turtle%20Shell",
     "tutorials": []
   },
   "mob-astrochelys-manis": {
-    "summary": "Astrochelys Manis drops 2 ingredients across 23 mapped spawn points.",
-    "explanation": "Drops\n• Manis Carapace\n• Turtle Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 23 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-1442, 143, -3332] radius 10\n• [-1405, 137, -3338] radius 10\n• [-1572, 33, -3119] radius 10\n• [-1568, 32, -3128] radius 10\n• [-1578, 35, -3129] radius 10\n• [-1553, 29, -3220] radius 10\n• [-1560, 27, -3220] radius 10\n• [-1554, 28, -3197] radius 10\n• [-1409, 51, -3175] radius 10\n• [-1422, 51, -3172] radius 10\n• [-1456, 47, -3151] radius 10\n• [-1459, 48, -3183] radius 10",
+    "summary": "Astrochelys Manis drops 2 ingredients across 20 mapped spawn points.",
+    "explanation": "Drops\n• Manis Carapace\n• Turtle Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 20 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1442, 143, -3332] radius 10\n• [-1405, 137, -3338] radius 10\n• [-1572, 33, -3119] radius 10\n• [-1568, 32, -3128] radius 10\n• [-1578, 35, -3129] radius 10\n• [-1553, 29, -3220] radius 10\n• [-1560, 27, -3220] radius 10\n• [-1554, 28, -3197] radius 10\n• [-1409, 51, -3175] radius 10\n• [-1422, 51, -3172] radius 10\n• [-1456, 47, -3151] radius 10\n• [-1459, 48, -3183] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AstrochelysManis.png/100px-AstrochelysManis.png?cd18ff",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Manis%20Carapace",
     "tutorials": []
   },
   "mob-atomic-gunk": {
-    "summary": "Atomic Gunk drops 7 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Dernic Parasite\n• Doom Stone\n• Gaze of Darkness\n• Gunkfueled Core\n• Olmic Artifact\n• Plutonium Waste\n• Sludge Parasite\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [918, 91, -955] radius 70\n• [1062, 129, -973] radius 70",
+    "summary": "Atomic Gunk drops 5 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Dernic Parasite\n• Gaze of Darkness\n• Gunkfueled Core\n• Olmic Artifact\n• Plutonium Waste\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [918, 91, -955] radius 70\n• [1062, 129, -973] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AtomicGunk.png/100px-AtomicGunk.png?de0062",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dernic%20Parasite",
@@ -346,8 +346,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-azer-foot-soldier": {
-    "summary": "Azer Foot Soldier drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Broken Helmet\n• Tempered Core\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1567, 45, -5180] radius 24",
+    "summary": "Azer Foot Soldier drops 2 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Broken Helmet\n• Tempered Core\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1485, 49, -5210] radius 12\n• [1456, 50, -5216] radius 12\n• [1429, 47, -5211] radius 15\n• [1389, 63, -5250] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AzerFootSoldier.png/100px-AzerFootSoldier.png?68118e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Broken%20Helmet",
@@ -370,16 +370,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-azer-vanquisher": {
-    "summary": "Azer Vanquisher drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Broken Helmet\n• Tempered Core\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1567, 45, -5180] radius 24",
+    "summary": "Azer Vanquisher drops 2 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Broken Helmet\n• Tempered Core\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1485, 49, -5210] radius 12\n• [1456, 50, -5216] radius 12\n• [1429, 47, -5211] radius 15\n• [1389, 63, -5250] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AzerVanquisher.png/100px-AzerVanquisher.png?d757e9",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Broken%20Helmet",
     "tutorials": []
   },
   "mob-azur-myconid": {
-    "summary": "Azur Myconid drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Elemental Crystal\n• Myconid Spores\n• Prismatic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-937, 47, -4701] radius 27",
+    "summary": "Azur Myconid drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Elemental Crystal\n• Myconid Spores\n• Prismatic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-957, 45, -4706] radius 6\n• [-1046, 45, -4581] radius 6\n• [-1066, 45, -4454] radius 6\n• [-625, 45, -4658] radius 6\n• [-1121, 45, -5070] radius 6\n• [-1160, 45, -5089] radius 6",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/AzurMyconid.png/100px-AzurMyconid.png?3e2c7e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Elemental%20Crystal",
@@ -443,7 +443,7 @@ export const MOBS_CONTENT = {
   },
   "mob-bandit-ranger": {
     "summary": "Bandit Ranger drops 2 ingredients across 5 mapped spawn points.",
-    "explanation": "Drops\n• Gold\n• Lockpicking Kit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [174, 46, -4911] radius 5\n• [205, 71, -4890] radius 5\n• [271, 81, -4871] radius 5\n• [260, 81, -4907] radius 5\n• [260, 81, -4907] radius 10",
+    "explanation": "Drops\n• Gold\n• Lockpicking Kit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [208, 84, -4649] radius 5\n• [268, 90, -4650] radius 5\n• [251, 90, -4647] radius 5\n• [278, 104, -4644] radius 2\n• [186, 57, -4870] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BanditRanger.png/100px-BanditRanger.png?34c795",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Gold",
@@ -458,8 +458,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-banshee-stag": {
-    "summary": "Banshee Stag drops 1 ingredient across 2 mapped spawn points.",
-    "explanation": "Drops\n• Spectral Horns\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1292, 50, -595] radius 5\n• [-1208, 55, -876] radius 5",
+    "summary": "Banshee Stag drops 1 ingredient across 8 mapped spawn points.",
+    "explanation": "Drops\n• Spectral Horns\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1389, 53, -603] radius 5\n• [-1107, 126, -634] radius 20\n• [-1132, 123, -592] radius 20\n• [-1165, 62, -759] radius 6\n• [-1358, 52, -552] radius 6\n• [-1147, 62, -743] radius 4\n• [-1125, 58, -897] radius 8\n• [-1381, 45, -719] radius 8",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Spectral%20Horns",
@@ -474,8 +474,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-basin-wight": {
-    "summary": "Basin Wight drops 3 ingredients across 10 mapped spawn points.",
-    "explanation": "Drops\n• Corrupted Bracken\n• Portal Emanation\n• Spike Residue\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [264, 38, -1343] radius 15\n• [230, 42, -1338] radius 18\n• [234, 65, -1348] radius 6\n• [254, 63, -1347] radius 6\n• [326, 56, -1251] radius 6\n• [299, 57, -1245] radius 4\n• [250, 60, -1243] radius 6\n• [239, 46, -1250] radius 6\n• [239, 18, -1322] radius 20\n• [217, 38, -1385] radius 15",
+    "summary": "Basin Wight drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Corrupted Bracken\n• Portal Emanation\n• Spike Residue\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [290, 45, -1212] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BasinWight.png/100px-BasinWight.png?ae7eac",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Corrupted%20Bracken",
@@ -571,7 +571,7 @@ export const MOBS_CONTENT = {
   },
   "mob-blackened-soul": {
     "summary": "Blackened Soul drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Ghostly Membrane\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-929, 78, -5554] radius 24",
+    "explanation": "Drops\n• Ghostly Membrane\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-658, 45, -5266] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BlackenedSoul.png/100px-BlackenedSoul.png?9019ca",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ghostly%20Membrane",
@@ -675,7 +675,7 @@ export const MOBS_CONTENT = {
   },
   "mob-bone-parasite": {
     "summary": "Bone Parasite drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Bug Parts\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [320, 42, -1974] radius 50",
+    "explanation": "Drops\n• Bug Parts\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [310, 57, -1859] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BoneParasite.png/100px-BoneParasite.png?a010e4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bug%20Parts",
@@ -706,8 +706,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-breathless-weird": {
-    "summary": "Breathless Weird drops 8 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Disturbed Aspect\n• Erratic Aspect\n• Evaporated Aspect\n• Gylia Essence\n• Igneous Aspect\n• Overload Aspect\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "summary": "Breathless Weird drops 8 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Arcane Anomaly\n• Disturbed Aspect\n• Erratic Aspect\n• Evaporated Aspect\n• Gylia Essence\n• Igneous Aspect\n• Overload Aspect\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-186, 48, -5124] radius 20\n• [-73, 43, -5049] radius 15\n• [-16, 44, -5083] radius 25\n• [-7, 43, -5140] radius 38\n• [-32, 37, -5196] radius 15\n• [12, 36, -5229] radius 15\n• [8, 43, -5310] radius 15\n• [-255, 41, -5313] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BreathlessWeird.png/100px-BreathlessWeird.png?efd1c4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -730,8 +730,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-burned-suburb-resident": {
-    "summary": "Burned Suburb Resident drops 4 ingredients across 8 mapped spawn points.",
-    "explanation": "Drops\n• Burnt Skull\n• Charred Bone\n• Corrupted Fragment\n• Rotten Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [49, 65, -1665] radius 5\n• [38, 68, -1770] radius 5\n• [229, 70, -1709] radius 5\n• [298, 67, -1677] radius 5\n• [308, 69, -1564] radius 5\n• [256, 70, -1714] radius 5\n• [230, 76, -1522] radius 5\n• [163, 68, -1503] radius 5",
+    "summary": "Burned Suburb Resident drops 4 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Burnt Skull\n• Charred Bone\n• Corrupted Fragment\n• Rotten Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [114, 67, -1532] radius 30\n• [213, 68, -1697] radius 30\n• [278, 67, -1440] radius 30\n• [203, 67, -1461] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BurnedSuburbResident.png/100px-BurnedSuburbResident.png?91ba68",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Burnt%20Skull",
@@ -762,8 +762,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-bushpig-matriarch": {
-    "summary": "Bushpig Matriarch drops 5 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Autonomous Core\n• Insulated Wiring\n• Mega Fern\n• Piquant Pork Fillet\n• Thorned Tusk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1805, 77, -2167] radius 20",
+    "summary": "Bushpig Matriarch drops 6 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Autonomous Core\n• Defective Circuits\n• Insulated Wiring\n• Mega Fern\n• Piquant Pork Fillet\n• Thorned Tusk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1805, 77, -2167] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/BushpigMatriarch.png/100px-BushpigMatriarch.png?d3b983",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Autonomous%20Core",
@@ -778,8 +778,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-cadaverous-pirate": {
-    "summary": "Cadaverous Pirate drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Gold Tooth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [484, 58, -2107] radius 16",
+    "summary": "Cadaverous Pirate drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Gold Tooth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [533, 35, -2049] radius 16\n• [556, 35, -2084] radius 12",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CadaverousPirate.png/100px-CadaverousPirate.png?7bae0b",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Gold%20Tooth",
@@ -802,16 +802,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-canyon-condor": {
-    "summary": "Canyon Condor drops 2 ingredients across 11 mapped spawn points.",
-    "explanation": "Drops\n• Condor Feather\n• Egg\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [1098, 41, -1329] radius 10\n• [1040, 43, -1504] radius 10\n• [1101, 47, -1536] radius 10\n• [1189, 46, -1581] radius 10\n• [1368, 44, -1533] radius 10\n• [1379, 40, -1505] radius 10\n• [1221, 43, -1452] radius 10\n• [1270, 46, -1435] radius 10\n• [1385, 44, -1406] radius 10\n• [1339, 44, -1415] radius 10\n• [-803, 67, -1909] radius 30",
+    "summary": "Canyon Condor drops 1 ingredient across 10 mapped spawn points.",
+    "explanation": "Drops\n• Condor Feather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [1098, 41, -1329] radius 10\n• [1040, 43, -1504] radius 10\n• [1101, 47, -1536] radius 10\n• [1189, 46, -1581] radius 10\n• [1368, 44, -1533] radius 10\n• [1379, 40, -1505] radius 10\n• [1221, 43, -1452] radius 10\n• [1270, 46, -1435] radius 10\n• [1385, 44, -1406] radius 10\n• [1339, 44, -1415] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CanyonCondor.png/100px-CanyonCondor.png?17a2e4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Condor%20Feather",
     "tutorials": []
   },
   "mob-canyon-fleris": {
-    "summary": "Canyon Fleris drops 3 ingredients across 10 mapped spawn points.",
-    "explanation": "Drops\n• Burning Soul\n• Flameheart\n• Warm Fleris\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [897, 44, -5345] radius 10\n• [891, 44, -5290] radius 10\n• [887, 44, -5319] radius 5\n• [922, 35, -5418] radius 5\n• [932, 30, -5406] radius 5\n• [974, 23, -5406] radius 5\n• [986, 18, -5413] radius 5\n• [997, 40, -5309] radius 5\n• [1049, 42, -5263] radius 6\n• [1078, 40, -5311] radius 8",
+    "summary": "Canyon Fleris drops 3 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Burning Soul\n• Flameheart\n• Warm Fleris\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [897, 44, -5345] radius 10\n• [891, 44, -5290] radius 10\n• [887, 44, -5319] radius 5\n• [922, 35, -5418] radius 5\n• [932, 30, -5406] radius 5\n• [974, 23, -5406] radius 5\n• [986, 18, -5413] radius 5\n• [997, 40, -5309] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CanyonFleris.png/100px-CanyonFleris.png?75c54c",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Burning%20Soul",
@@ -939,7 +939,7 @@ export const MOBS_CONTENT = {
   },
   "mob-chalky-kanter": {
     "summary": "Chalky Kanter drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Calcified Ligament\n• Condensed Darkness\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1064, 84, -430] radius 0",
+    "explanation": "Drops\n• Calcified Ligament\n• Condensed Darkness\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [837, 80, -540] radius 100",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ChalkyKanter.png/100px-ChalkyKanter.png?74137e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Calcified%20Ligament",
@@ -962,8 +962,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-charging-minotaur": {
-    "summary": "Charging Minotaur drops 3 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Ivory Tusk\n• Nose Ring\n• Tough Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [487, 27, -5191] radius 8\n• [461, 28, -5130] radius 6\n• [458, 28, -5112] radius 8\n• [472, 28, -5142] radius 5\n• [477, 27, -5159] radius 5\n• [450, 27, -5163] radius 6\n• [451, 27, -5144] radius 8",
+    "summary": "Charging Minotaur drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Ivory Tusk\n• Nose Ring\n• Tough Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [234, 79, -4906] radius 10\n• [229, 79, -4927] radius 6\n• [226, 79, -4949] radius 6\n• [241, 80, -4998] radius 10\n• [213, 80, -4990] radius 10\n• [182, 75, -5052] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ChargingMinotaur.png/100px-ChargingMinotaur.png?99b1b6",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ivory%20Tusk",
@@ -1058,8 +1058,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-cold-fang": {
-    "summary": "Cold Fang drops 4 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Bob's Tear\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-116, 67, -890] radius 5\n• [15, 70, -824] radius 5\n• [22, 68, -739] radius 5\n• [-60, 67, -699] radius 5\n• [3, 68, -673] radius 5\n• [193, 72, -735] radius 5\n• [197, 80, -1013] radius 5",
+    "summary": "Cold Fang drops 4 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Bob's Tear\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ColdFang.png/100px-ColdFang.png?9dbd59",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bob's%20Tear",
@@ -1154,11 +1154,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-corkus-bandit": {
-    "summary": "Corkus Bandit drops 2 ingredients across 60 mapped spawn points.",
-    "explanation": "Drops\n• Gold Bar\n• Protective Fabric\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 60 unique spawn points recorded.\n• Spawn data forms 9 exact clusters.\n\nSample Coordinates\n• [-1755, 72, -2435] radius 0\n• [-1738, 65, -2422] radius 0\n• [-1730, 112, -2249] radius 0\n• [-1734, 113, -2244] radius 0\n• [-1736, 114, -2241] radius 0\n• [-1441, 69, -2422] radius 0\n• [-1424, 69, -2427] radius 0\n• [-1426, 69, -2437] radius 0\n• [-1622, 78, -3164] radius 0\n• [-1601, 70, -3149] radius 0\n• [-1604, 70, -3172] radius 0\n• [-1345, 61, -3210] radius 0",
+    "summary": "Corkus Bandit drops 1 ingredient across 58 mapped spawn points.",
+    "explanation": "Drops\n• Protective Fabric\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 58 unique spawn points recorded.\n• Spawn data forms 8 exact clusters.\n\nSample Coordinates\n• [-1755, 72, -2435] radius 0\n• [-1738, 65, -2422] radius 0\n• [-1730, 112, -2249] radius 0\n• [-1734, 113, -2244] radius 0\n• [-1736, 114, -2241] radius 0\n• [-1441, 69, -2422] radius 0\n• [-1424, 69, -2427] radius 0\n• [-1426, 69, -2437] radius 0\n• [-1622, 78, -3164] radius 0\n• [-1601, 70, -3149] radius 0\n• [-1604, 70, -3172] radius 0\n• [-1345, 61, -3210] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CorkusBandit%28a%29.png/100px-CorkusBandit%28a%29.png?b3c35f",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Gold%20Bar",
+    "sourceUrl": "https://wynncraft.com/item/Protective%20Fabric",
     "tutorials": []
   },
   "mob-corrupt-hex": {
@@ -1171,7 +1171,7 @@ export const MOBS_CONTENT = {
   },
   "mob-corrupt-stone": {
     "summary": "Corrupt Stone drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Blaze Powder\n• Corrupted Bracken\n• Spike Residue\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [198, 51, -1291] radius 35",
+    "explanation": "Drops\n• Blaze Powder\n• Corrupted Bracken\n• Spike Residue\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [290, 45, -1212] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CorruptStone.png/100px-CorruptStone.png?569d47",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Blaze%20Powder",
@@ -1227,7 +1227,7 @@ export const MOBS_CONTENT = {
   },
   "mob-corrupted-lookout": {
     "summary": "Corrupted Lookout drops 3 ingredients across 5 mapped spawn points.",
-    "explanation": "Drops\n• Lost Talisman\n• Rancid Flesh\n• Tribal Tome\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-996, 108, -561] radius 12\n• [-604, 83, -293] radius 18\n• [-731, 124, -234] radius 9\n• [-710, 124, -233] radius 9\n• [-677, 129, -238] radius 12",
+    "explanation": "Drops\n• Lost Talisman\n• Rancid Flesh\n• Tribal Tome\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-976, 55, -492] radius 2\n• [-991, 82, -473] radius 3\n• [-995, 84, -486] radius 3\n• [-535, 42, -377] radius 8\n• [-550, 47, -379] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CorruptedLookout.png/100px-CorruptedLookout.png?3d5466",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Lost%20Talisman",
@@ -1243,7 +1243,7 @@ export const MOBS_CONTENT = {
   },
   "mob-corrupted-scout": {
     "summary": "Corrupted Scout drops 2 ingredients across 5 mapped spawn points.",
-    "explanation": "Drops\n• Lost Talisman\n• Tribal Tome\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-996, 108, -561] radius 12\n• [-604, 83, -293] radius 18\n• [-731, 124, -234] radius 9\n• [-710, 124, -233] radius 9\n• [-677, 129, -238] radius 12",
+    "explanation": "Drops\n• Lost Talisman\n• Tribal Tome\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-976, 55, -492] radius 2\n• [-991, 82, -473] radius 3\n• [-995, 84, -486] radius 3\n• [-535, 42, -377] radius 8\n• [-550, 47, -379] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CorruptedScout%28Lv70%29.png/100px-CorruptedScout%28Lv70%29.png?97f4d5",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Lost%20Talisman",
@@ -1282,8 +1282,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-cow": {
-    "summary": "Cow drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Leather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1551, 60, -5588] radius 13",
+    "summary": "Cow drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Leather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-803, 67, -1909] radius 30\n• [-1551, 60, -5588] radius 13",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Cow%28Lv1%29.png/100px-Cow%28Lv1%29.png?1e63e4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Leather",
@@ -1442,8 +1442,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-cursed-pirate": {
-    "summary": "Cursed Pirate drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Glittering Silt\n• Seagrass\n• Waterlogged Branch\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [793, 43, -2368] radius 4",
+    "summary": "Cursed Pirate drops 3 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Glittering Silt\n• Seagrass\n• Waterlogged Branch\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [844, 37, -2408] radius 30\n• [760, 49, -2397] radius 30\n• [877, 41, -2393] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/CursedPirate.png/100px-CursedPirate.png?643f65",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Glittering%20Silt",
@@ -1546,8 +1546,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dead-ice-cutter": {
-    "summary": "Dead Ice Cutter drops 5 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Bob's Tear\n• Frostbitten Flesh\n• Icy Shard\n• Large Lapis\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-35, 72, -729] radius 70\n• [9, 68, -902] radius 70",
+    "summary": "Dead Ice Cutter drops 5 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Bob's Tear\n• Frostbitten Flesh\n• Icy Shard\n• Large Lapis\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DeadIceCutter.png/100px-DeadIceCutter.png?27ccc3",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bob's%20Tear",
@@ -1578,11 +1578,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dead-pirate-guard": {
-    "summary": "Dead Pirate Guard drops 2 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Bone Meal\n• Pigman Meat\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-632, 30, -3208] radius 0\n• [-630, 27, -3193] radius 0\n• [-633, 25, -3207] radius 0\n• [-690, 20, -3206] radius 1",
+    "summary": "Dead Pirate Guard drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Pigman Meat\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-690, 20, -3206] radius 1",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DeadPirateGuard.png/100px-DeadPirateGuard.png?e27f0a",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Bone%20Meal",
+    "sourceUrl": "https://wynncraft.com/item/Pigman%20Meat",
     "tutorials": []
   },
   "mob-dead-prospector": {
@@ -1594,8 +1594,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dead-suburb-resident": {
-    "summary": "Dead Suburb Resident drops 3 ingredients across 8 mapped spawn points.",
-    "explanation": "Drops\n• Corrupted Fragment\n• Crumbling Skull\n• Rotten Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [49, 65, -1665] radius 5\n• [38, 68, -1770] radius 5\n• [229, 70, -1709] radius 5\n• [298, 67, -1677] radius 5\n• [308, 69, -1564] radius 5\n• [256, 70, -1714] radius 5\n• [230, 76, -1522] radius 5\n• [163, 68, -1503] radius 5",
+    "summary": "Dead Suburb Resident drops 3 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Corrupted Fragment\n• Crumbling Skull\n• Rotten Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [114, 67, -1532] radius 30\n• [213, 68, -1697] radius 30\n• [278, 67, -1440] radius 30\n• [203, 67, -1461] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DeadSuburbResident.png/100px-DeadSuburbResident.png?aa72aa",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Corrupted%20Fragment",
@@ -1626,8 +1626,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-decay-weird": {
-    "summary": "Decay Weird drops 3 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Repulsive Aspect\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-510, 64, -5441] radius 32\n• [-546, 56, -5344] radius 50",
+    "summary": "Decay Weird drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Arcane Anomaly\n• Repulsive Aspect\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-502, 47, -5293] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DecayWeird.png/100px-DecayWeird.png?ef2f3d",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -1682,8 +1682,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dernic-lurker": {
-    "summary": "Dernic Lurker drops 2 ingredients across 25 mapped spawn points.",
-    "explanation": "Drops\n• Contorted Stone\n• Ominous Pearl\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 25 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [565, 72, -1025] radius 2\n• [657, 97, -866] radius 2\n• [597, 82, -833] radius 2\n• [548, 80, -938] radius 2\n• [486, 39, -793] radius 8\n• [489, 36, -848] radius 8\n• [523, 35, -802] radius 2\n• [584, 26, -796] radius 2\n• [558, 17, -847] radius 2\n• [628, 19, -842] radius 2\n• [469, 38, -831] radius 2\n• [503, 33, -875] radius 2",
+    "summary": "Dernic Lurker drops 2 ingredients across 36 mapped spawn points.",
+    "explanation": "Drops\n• Contorted Stone\n• Ominous Pearl\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 36 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [565, 72, -1025] radius 14\n• [657, 97, -866] radius 14\n• [597, 82, -833] radius 14\n• [548, 80, -938] radius 14\n• [533, 92, -354] radius 8\n• [486, 39, -793] radius 8\n• [489, 36, -848] radius 8\n• [523, 35, -802] radius 14\n• [584, 26, -796] radius 14\n• [558, 17, -847] radius 14\n• [628, 19, -842] radius 14\n• [469, 38, -831] radius 14",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DernicLurker.png/100px-DernicLurker.png?9f3c92",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Contorted%20Stone",
@@ -1730,8 +1730,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dire-fang": {
-    "summary": "Dire Fang drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-265, 21, -386] radius 40\n• [-236, 23, -400] radius 40\n• [-188, 24, -369] radius 40\n• [-189, 23, -421] radius 40",
+    "summary": "Dire Fang drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-458, 40, -293] radius 24",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DireFang.png/100px-DireFang.png?aa1623",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Large%20Lapis",
@@ -1778,16 +1778,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-drenched-zombie": {
-    "summary": "Drenched Zombie drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Fresh Water\n• Rotten Flesh\n• Watery Aura\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-564, 37, -1729] radius 2\n• [-564, 37, -1729] radius 5\n• [-564, 36, -1705] radius 2",
+    "summary": "Drenched Zombie drops 2 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Fresh Water\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-564, 37, -1729] radius 2\n• [-564, 37, -1729] radius 5\n• [-564, 36, -1705] radius 2",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DrenchedZombie.png/100px-DrenchedZombie.png?e566dc",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Fresh%20Water",
     "tutorials": []
   },
   "mob-drowned-sarnfic-citizen": {
-    "summary": "Drowned Sarnfic Citizen drops 3 ingredients across 13 mapped spawn points.",
-    "explanation": "Drops\n• Aquatic Beauty\n• Naval Shard\n• Naval Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 13 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-210, 6, -3405] radius 15\n• [-213, 6, -3372] radius 15\n• [-210, 6, -3326] radius 15\n• [-176, 6, -3283] radius 15\n• [-141, 6, -3253] radius 15\n• [-109, 6, -3217] radius 15\n• [-110, 6, -3190] radius 15\n• [-142, 10, -3123] radius 15\n• [-192, 6, -3124] radius 15\n• [-193, 6, -3094] radius 15\n• [-170, 6, -3046] radius 15\n• [-116, 6, -3052] radius 30",
+    "summary": "Drowned Sarnfic Citizen drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Aquatic Beauty\n• Naval Shard\n• Naval Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-45, 11, -3037] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DrownedSarnficCitizen.png/100px-DrownedSarnficCitizen.png?818ec2",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Aquatic%20Beauty",
@@ -1859,7 +1859,7 @@ export const MOBS_CONTENT = {
   },
   "mob-dusk-kanter": {
     "summary": "Dusk Kanter drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Calcified Ligament\n• Condensed Darkness\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [926, 103, -342] radius 0",
+    "explanation": "Drops\n• Calcified Ligament\n• Condensed Darkness\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [837, 80, -540] radius 100",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/DuskKanter.png/100px-DuskKanter.png?7117bb",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Calcified%20Ligament",
@@ -1955,15 +1955,15 @@ export const MOBS_CONTENT = {
   },
   "mob-elemental-weird": {
     "summary": "Elemental Weird drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-378, 49, -5190] radius 20\n• [-335, 48, -5202] radius 25\n• [-331, 55, -5305] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ElementalWeird.png/100px-ElementalWeird.png?45d319",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
     "tutorials": []
   },
   "mob-emerald-dragonling": {
-    "summary": "Emerald Dragonling drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1239, 48, -4349] radius 15\n• [1251, 64, -4386] radius 16\n• [1242, 82, -4425] radius 20",
+    "summary": "Emerald Dragonling drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1375, 94, -4474] radius 20\n• [931, 86, -4665] radius 20\n• [893, 70, -4680] radius 20\n• [851, 63, -4694] radius 20\n• [857, 63, -4603] radius 20\n• [851, 83, -4615] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/EmeraldDragonling.png/100px-EmeraldDragonling.png?d67e4e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dragon%20Aura",
@@ -2010,8 +2010,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-enraged-minotaur": {
-    "summary": "Enraged Minotaur drops 3 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Ivory Tusk\n• Nose Ring\n• Tough Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [487, 27, -5191] radius 8\n• [461, 28, -5130] radius 6\n• [458, 28, -5112] radius 8\n• [472, 28, -5142] radius 5\n• [477, 27, -5159] radius 5\n• [450, 27, -5163] radius 6\n• [451, 27, -5144] radius 8",
+    "summary": "Enraged Minotaur drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Ivory Tusk\n• Nose Ring\n• Tough Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [234, 79, -4906] radius 10\n• [229, 79, -4927] radius 6\n• [226, 79, -4949] radius 6\n• [241, 80, -4998] radius 10\n• [213, 80, -4990] radius 10\n• [182, 75, -5052] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/EnragedMinotaur.png/100px-EnragedMinotaur.png?d44769",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ivory%20Tusk",
@@ -2146,8 +2146,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-flaming-skull": {
-    "summary": "Flaming Skull drops 2 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Hellish Cinders\n• Victim's Skull\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1324, 46, -5516] radius 60\n• [-1274, 45, -5418] radius 36\n• [-1162, 43, -5326] radius 50\n• [-1258, 45, -5149] radius 32",
+    "summary": "Flaming Skull drops 2 ingredients across 7 mapped spawn points.",
+    "explanation": "Drops\n• Hellish Cinders\n• Victim's Skull\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1377, 50, -5138] radius 50\n• [-1308, 43, -5324] radius 62\n• [-1160, 44, -5426] radius 55\n• [-1327, 47, -5226] radius 55\n• [-1064, 45, -5444] radius 55\n• [-1228, 45, -5531] radius 55\n• [-1174, 43, -5284] radius 31",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/FlamingSkull.png/100px-FlamingSkull.png?b851b8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Hellish%20Cinders",
@@ -2234,16 +2234,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-freelancer": {
-    "summary": "Freelancer drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Looted Alloy\n• Windswept Roots\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1368, 92, -4332] radius 7",
+    "summary": "Freelancer drops 2 ingredients across 22 mapped spawn points.",
+    "explanation": "Drops\n• Looted Alloy\n• Windswept Roots\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 22 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1361, 44, -5010] radius 12\n• [-1388, 44, -4935] radius 10\n• [-1272, 74, -4902] radius 8\n• [-1402, 48, -4819] radius 6\n• [-1368, 53, -4812] radius 9\n• [-1355, 51, -4774] radius 9\n• [-1337, 49, -4745] radius 5\n• [-1255, 78, -4875] radius 10\n• [-1273, 91, -4738] radius 6\n• [-1218, 86, -4734] radius 8\n• [-1249, 108, -4740] radius 7\n• [-1206, 107, -4750] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Freelancer.png/100px-Freelancer.png?ac1ff6",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Looted%20Alloy",
     "tutorials": []
   },
   "mob-freewheeler": {
-    "summary": "Freewheeler drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Looted Alloy\n• Windswept Roots\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1368, 92, -4332] radius 7",
+    "summary": "Freewheeler drops 2 ingredients across 22 mapped spawn points.",
+    "explanation": "Drops\n• Looted Alloy\n• Windswept Roots\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 22 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1361, 44, -5010] radius 12\n• [-1388, 44, -4935] radius 10\n• [-1272, 74, -4902] radius 8\n• [-1402, 48, -4819] radius 6\n• [-1368, 53, -4812] radius 9\n• [-1355, 51, -4774] radius 9\n• [-1337, 49, -4745] radius 5\n• [-1255, 78, -4875] radius 10\n• [-1273, 91, -4738] radius 6\n• [-1218, 86, -4734] radius 8\n• [-1249, 108, -4740] radius 7\n• [-1206, 107, -4750] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Freewheeler.png/100px-Freewheeler.png?ef9f15",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Looted%20Alloy",
@@ -2258,8 +2258,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-frigid-fang": {
-    "summary": "Frigid Fang drops 3 ingredients across 6 mapped spawn points.",
-    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-388, 23, -323] radius 50\n• [-264, 23, -342] radius 50\n• [-146, 24, -396] radius 70\n• [-42, 71, -708] radius 10\n• [-66, 67, -765] radius 10\n• [11, 67, -690] radius 30",
+    "summary": "Frigid Fang drops 3 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n• Wolf Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-220, 75, -598] radius 1\n• [-174, 90, -771] radius 1\n• [-72, 75, -620] radius 1\n• [165, 79, -654] radius 1\n• [263, 91, -929] radius 1\n• [-390, 56, -528] radius 1\n• [-295, 61, -296] radius 1\n• [-332, 88, -295] radius 1",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/FrigidFang.png/100px-FrigidFang.png?eef434",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Large%20Lapis",
@@ -2282,8 +2282,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-frost-weird": {
-    "summary": "Frost Weird drops 4 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Iceberries\n• Wintery Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "summary": "Frost Weird drops 4 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Iceberries\n• Wintery Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-186, 48, -5124] radius 20\n• [-73, 43, -5049] radius 15\n• [-16, 44, -5083] radius 25\n• [-7, 43, -5140] radius 38\n• [-32, 37, -5196] radius 15\n• [12, 36, -5229] radius 15\n• [8, 43, -5310] radius 15\n• [-255, 41, -5313] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/FrostWeird.png/100px-FrostWeird.png?7e518f",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -2362,8 +2362,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-fungal-knight": {
-    "summary": "Fungal Knight drops 2 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Dried Gill\n• Toxic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [731, 25, -1602] radius 20\n• [765, 28, -1563] radius 20\n• [699, 40, -1586] radius 20\n• [730, 29, -1541] radius 20",
+    "summary": "Fungal Knight drops 2 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Dried Gill\n• Toxic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [692, 29, -1630] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/FungalKnight.png/100px-FungalKnight.png?201e52",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dried%20Gill",
@@ -2386,8 +2386,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-gale-dragonling": {
-    "summary": "Gale Dragonling drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1239, 48, -4349] radius 15\n• [1251, 64, -4386] radius 16\n• [1242, 82, -4425] radius 20",
+    "summary": "Gale Dragonling drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1375, 94, -4474] radius 20\n• [931, 86, -4665] radius 20\n• [893, 70, -4680] radius 20\n• [851, 63, -4694] radius 20\n• [857, 63, -4603] radius 20\n• [851, 83, -4615] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GaleDragonling.png/100px-GaleDragonling.png?1cde78",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dragon%20Aura",
@@ -2427,7 +2427,7 @@ export const MOBS_CONTENT = {
   },
   "mob-gel-weird": {
     "summary": "Gel Weird drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Arcane Anomaly\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-500, 73, -5273] radius 0",
+    "explanation": "Drops\n• Arcane Anomaly\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-502, 47, -5293] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GelWeird.png/100px-GelWeird.png?2165f4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -2474,8 +2474,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-gerten-hunter": {
-    "summary": "Gerten Hunter drops 4 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Gert Skin\n• Hunter's Disguise\n• Pig's Remains\n• Pig's Skull\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-265, 36, -5501] radius 3",
+    "summary": "Gerten Hunter drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Gert Skin\n• Hunter's Disguise\n• Pig's Skull\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-265, 36, -5501] radius 3",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Gert%20Skin",
@@ -2530,8 +2530,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-giant-weevil": {
-    "summary": "Giant Weevil drops 2 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Munched Grass\n• Wood Snippet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [939, 70, -1344] radius 5\n• [985, 41, -1380] radius 5\n• [1016, 44, -1366] radius 4\n• [1016, 44, -1366] radius 6",
+    "summary": "Giant Weevil drops 2 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Munched Grass\n• Wood Snippet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [985, 41, -1380] radius 5\n• [1016, 44, -1366] radius 4\n• [1016, 44, -1366] radius 6",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GiantWeevil%28Lv12%29.png/100px-GiantWeevil%28Lv12%29.png?390cab",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Munched%20Grass",
@@ -2554,8 +2554,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-goblin-forager": {
-    "summary": "Goblin Forager drops 4 ingredients across 8 mapped spawn points.",
-    "explanation": "Drops\n• Gold Nugget\n• Natural Nitrates\n• Runner's Bandages\n• Torn Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1888, 44, -4896] radius 4\n• [-1837, 52, -4875] radius 4\n• [-1788, 54, -4902] radius 4\n• [-1674, 56, -4887] radius 4\n• [-1706, 55, -4859] radius 4\n• [-1708, 61, -4891] radius 4\n• [-1637, 51, -4925] radius 6\n• [-1637, 51, -4925] radius 3",
+    "summary": "Goblin Forager drops 4 ingredients across 9 mapped spawn points.",
+    "explanation": "Drops\n• Gold Nugget\n• Natural Nitrates\n• Runner's Bandages\n• Torn Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1683, 61, -4936] radius 20\n• [-1550, 54, -5025] radius 35\n• [-1643, 59, -4815] radius 40\n• [-1535, 49, -4612] radius 30\n• [-1726, 53, -4666] radius 40\n• [-1847, 83, -4706] radius 30\n• [-1847, 83, -4706] radius 15\n• [-1923, 38, -4660] radius 20\n• [-1902, 54, -4676] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GoblinForager.png/100px-GoblinForager.png?73a3a8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Gold%20Nugget",
@@ -2618,8 +2618,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-gooligan": {
-    "summary": "Gooligan drops 4 ingredients across 41 mapped spawn points.",
-    "explanation": "Drops\n• Discarded Junk\n• Meal Scraps\n• Mucoid Matter\n• Oddly Untouched Marshmallow\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 41 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-2207, 41, -670] radius 0\n• [-2262, 37, -654] radius 0\n• [-2144, 33, -615] radius 0\n• [-2027, 27, -529] radius 0\n• [-1957, 27, -545] radius 0\n• [-1804, 36, -704] radius 0\n• [-1836, 30, -796] radius 0\n• [-1822, 40, -846] radius 0\n• [-1882, 38, -859] radius 0\n• [-1966, 46, -888] radius 0\n• [-2048, 38, -853] radius 0\n• [-2124, 40, -899] radius 0",
+    "summary": "Gooligan drops 4 ingredients across 11 mapped spawn points.",
+    "explanation": "Drops\n• Discarded Junk\n• Meal Scraps\n• Mucoid Matter\n• Oddly Untouched Marshmallow\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-2207, 41, -670] radius 0\n• [-2262, 37, -654] radius 0\n• [-2144, 33, -615] radius 0\n• [-2027, 27, -529] radius 0\n• [-1957, 27, -545] radius 0\n• [-1804, 36, -704] radius 0\n• [-1836, 30, -796] radius 0\n• [-1822, 40, -846] radius 0\n• [-1882, 38, -859] radius 0\n• [-1966, 46, -888] radius 0\n• [-2048, 38, -853] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Gooligan.png/100px-Gooligan.png?5e9c33",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Discarded%20Junk",
@@ -2650,24 +2650,24 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-green-foot": {
-    "summary": "Green Foot drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Doom Stone\n• Green Foot\n• Sludge Parasite\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [946, 124, -1073] radius 2\n• [1062, 76, -977] radius 1\n• [911, 89, -962] radius 0",
+    "summary": "Green Foot drops 1 ingredient across 3 mapped spawn points.",
+    "explanation": "Drops\n• Green Foot\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [946, 124, -1073] radius 2\n• [1062, 76, -977] radius 1\n• [911, 89, -962] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GreenFoot.png/100px-GreenFoot.png?cd7e98",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Doom%20Stone",
+    "sourceUrl": "https://wynncraft.com/item/Green%20Foot",
     "tutorials": []
   },
   "mob-gritty-zombie": {
-    "summary": "Gritty Zombie drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Gritty Rocks\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1389, 100, -2002] radius 7",
+    "summary": "Gritty Zombie drops 1 ingredient across 5 mapped spawn points.",
+    "explanation": "Drops\n• Gritty Rocks\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [1363, 83, -2095] radius 8\n• [1358, 77, -1969] radius 5\n• [1293, 76, -1903] radius 8\n• [1293, 77, -1812] radius 7\n• [1298, 76, -1757] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/GrittyZombie.png/100px-GrittyZombie.png?b85062",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Gritty%20Rocks",
     "tutorials": []
   },
   "mob-grook": {
-    "summary": "Grook drops 2 ingredients across 14 mapped spawn points.",
-    "explanation": "Drops\n• Egg\n• Grook Feather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 14 unique spawn points recorded.\n• Spawn data forms 6 exact clusters.\n\nSample Coordinates\n• [503, 66, -1582] radius 13\n• [478, 67, -1620] radius 6\n• [-606, 48, -5005] radius 5\n• [-628, 48, -4991] radius 5\n• [-629, 46, -4972] radius 5\n• [-269, 32, -4776] radius 5\n• [-288, 32, -4776] radius 5\n• [-180, 39, -4665] radius 5\n• [-166, 39, -4663] radius 5\n• [-325, 89, -4448] radius 5\n• [-315, 105, -4418] radius 5\n• [-297, 103, -4413] radius 5",
+    "summary": "Grook drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Egg\n• Grook Feather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [503, 66, -1582] radius 13\n• [478, 67, -1620] radius 6\n• [-586, 46, -4852] radius 10\n• [-371, 132, -4443] radius 10\n• [-630, 43, -5160] radius 10\n• [-694, 57, -1868] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Grook%28Lv75%29.png/100px-Grook%28Lv75%29.png?178145",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Egg",
@@ -2731,7 +2731,7 @@ export const MOBS_CONTENT = {
   },
   "mob-harnort-compound-grunt": {
     "summary": "Harnort Compound Grunt drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Bandit Rations\n• Chipped Quartz\n• Pure Quartz\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1431, 52, -4354] radius 20",
+    "explanation": "Drops\n• Bandit Rations\n• Chipped Quartz\n• Pure Quartz\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1508, 41, -4384] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/HarnortCompoundGrunt.png/100px-HarnortCompoundGrunt.png?2d4103",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bandit%20Rations",
@@ -2747,7 +2747,7 @@ export const MOBS_CONTENT = {
   },
   "mob-harnort-compound-roughneck": {
     "summary": "Harnort Compound Roughneck drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Bandit Rations\n• Chipped Quartz\n• Pure Quartz\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1431, 52, -4354] radius 20",
+    "explanation": "Drops\n• Bandit Rations\n• Chipped Quartz\n• Pure Quartz\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1508, 41, -4384] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/HarnortCompoundRoughneck.png/100px-HarnortCompoundRoughneck.png?d87c1d",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bandit%20Rations",
@@ -2858,8 +2858,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-high-fire-elemental": {
-    "summary": "High Fire Elemental drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Fiery Aura\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [815, 14, -5372] radius 0\n• [768, 16, -5415] radius 0\n• [749, 23, -5437] radius 0",
+    "summary": "High Fire Elemental drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Fiery Aura\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [768, 16, -5415] radius 0\n• [749, 23, -5437] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/HighFireElemental.png/100px-HighFireElemental.png?3c695c",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Fiery%20Aura",
@@ -2898,11 +2898,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-highlands-ranger": {
-    "summary": "Highlands Ranger drops 5 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Commander's Spyglass\n• Emergency Stimulant\n• Honoured Commander's Medal\n• Soldier Rations\n• Stolen Heirloom\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1071, 90, -1180] radius 50\n• [-1346, 84, -1018] radius 20\n• [-1254, 91, -1032] radius 0\n• [-1284, 92, -1038] radius 0\n• [-1243, 87, -1016] radius 0\n• [-1266, 90, -1038] radius 0\n• [-1287, 92, -1042] radius 0",
+    "summary": "Highlands Ranger drops 2 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Soldier Rations\n• Stolen Heirloom\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1254, 91, -1032] radius 0\n• [-1284, 92, -1038] radius 0\n• [-1243, 87, -1016] radius 0\n• [-1266, 90, -1038] radius 0\n• [-1287, 92, -1042] radius 0",
     "coverImage": "",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Commander's%20Spyglass",
+    "sourceUrl": "https://wynncraft.com/item/Soldier%20Rations",
     "tutorials": []
   },
   "mob-highlands-soldier": {
@@ -2979,7 +2979,7 @@ export const MOBS_CONTENT = {
   },
   "mob-holehold-orc-marathon": {
     "summary": "Holehold Orc Marathon drops 8 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Ancient Heart\n• Green Scale\n• Natural Nitrates\n• Orc Eye\n• Orc Teeth\n• Primeval Skin\n• Runner's Bandages\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1712, 26, -4747] radius 0",
+    "explanation": "Drops\n• Ancient Heart\n• Green Scale\n• Natural Nitrates\n• Orc Eye\n• Orc Teeth\n• Primeval Skin\n• Runner's Bandages\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1656, 55, -4894] radius 250",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/HoleholdOrcMarathon.png/100px-HoleholdOrcMarathon.png?14eb96",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ancient%20Heart",
@@ -3187,7 +3187,7 @@ export const MOBS_CONTENT = {
   },
   "mob-intense-weird": {
     "summary": "Intense Weird drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Overload Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Overload Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-378, 49, -5190] radius 20\n• [-335, 48, -5202] radius 25\n• [-331, 55, -5305] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/IntenseWeird.png/100px-IntenseWeird.png?373abd",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -3218,8 +3218,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-jad-lr-myconid": {
-    "summary": "Jad'lr Myconid drops 3 ingredients across 11 mapped spawn points.",
-    "explanation": "Drops\n• Elemental Crystal\n• Myconid Spores\n• Prismatic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-886, 45, -4723] radius 5\n• [-920, 45, -4689] radius 5\n• [-979, 44, -4683] radius 5\n• [-1074, 44, -4507] radius 5\n• [-1017, 52, -4481] radius 5\n• [-1079, 44, -4436] radius 5\n• [-1024, 45, -4841] radius 5\n• [-1031, 45, -4858] radius 5\n• [-1127, 45, -5056] radius 5\n• [-1181, 45, -5101] radius 5\n• [-1233, 46, -4900] radius 5",
+    "summary": "Jad'lr Myconid drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Elemental Crystal\n• Myconid Spores\n• Prismatic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-937, 47, -4701] radius 27",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Jad%27lrMyconid.png/100px-Jad%27lrMyconid.png?3d51a7",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Elemental%20Crystal",
@@ -3274,8 +3274,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-jungle-slime": {
-    "summary": "Jungle Slime drops 3 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Ancient Coins\n• Gelatinous Slime Chunk\n• Viscous Slime\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-494, 49, -589] radius 8\n• [-549, 63, -694] radius 34\n• [-607, 66, -640] radius 38\n• [-525, 68, -642] radius 31\n• [-514, 73, -766] radius 25\n• [-619, 60, -756] radius 36\n• [-699, 62, -729] radius 32",
+    "summary": "Jungle Slime drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Ancient Coins\n• Gelatinous Slime Chunk\n• Viscous Slime\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-549, 63, -694] radius 34\n• [-607, 66, -640] radius 38\n• [-525, 68, -642] radius 31\n• [-514, 73, -766] radius 25\n• [-619, 60, -756] radius 36\n• [-699, 62, -729] radius 32",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/JungleSlime%28Large%29.png/100px-JungleSlime%28Large%29.png?48543d",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ancient%20Coins",
@@ -3315,7 +3315,7 @@ export const MOBS_CONTENT = {
   },
   "mob-kandrekk-spiritbinder": {
     "summary": "Kandrekk Spiritbinder drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-929, 78, -5554] radius 24",
+    "explanation": "Drops\n• Ritual Catalyst\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-658, 45, -5266] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/KandrekkSpiritbinder.png/100px-KandrekkSpiritbinder.png?4db9aa",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ritual%20Catalyst",
@@ -3362,8 +3362,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-kipchak-swordancer": {
-    "summary": "Kipchak Swordancer drops 3 ingredients across 12 mapped spawn points.",
-    "explanation": "Drops\n• Crumpled Propaganda\n• High Explosive\n• Manufactured Shortsword\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1477, 131, -803] radius 5\n• [-1755, 131, -813] radius 12\n• [-1624, 128, -773] radius 15\n• [-1624, 128, -773] radius 25\n• [-1510, 131, -763] radius 15\n• [-1549, 132, -708] radius 10\n• [-1626, 128, -783] radius 30\n• [-1688, 129, -860] radius 25\n• [-1689, 135, -946] radius 30\n• [-1587, 129, -888] radius 10\n• [-1658, 129, -878] radius 5\n• [-1750, 131, -779] radius 10",
+    "summary": "Kipchak Swordancer drops 2 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Crumpled Propaganda\n• Manufactured Shortsword\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1477, 131, -803] radius 5\n• [-1755, 131, -813] radius 12\n• [-1624, 128, -773] radius 15\n• [-1624, 128, -773] radius 25",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/KipchakSwordancer.png/100px-KipchakSwordancer.png?616023",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Crumpled%20Propaganda",
@@ -3386,16 +3386,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-l-2nforcer-drone": {
-    "summary": "L-2nforcer Drone drops 2 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1623, 40, -2454] radius 20\n• [-1619, 41, -2475] radius 20",
+    "summary": "L-2nforcer Drone drops 3 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1623, 40, -2454] radius 20\n• [-1619, 41, -2475] radius 20",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Post-Processing%20Microchip",
     "tutorials": []
   },
   "mob-l-2unition-drone": {
-    "summary": "L-2unition Drone drops 2 ingredients across 24 mapped spawn points.",
-    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 24 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1664, 100, -2663] radius 0\n• [-1672, 81, -2624] radius 3\n• [-1698, 75, -2634] radius 6\n• [-1640, 81, -2543] radius 4\n• [-1585, 81, -2573] radius 6\n• [-1655, 80, -2248] radius 6\n• [-1608, 79, -2250] radius 6\n• [-1552, 75, -2241] radius 6\n• [-1742, 75, -2555] radius 6\n• [-1777, 69, -2542] radius 6\n• [-1772, 73, -2647] radius 6\n• [-1319, 53, -2464] radius 0",
+    "summary": "L-2unition Drone drops 3 ingredients across 24 mapped spawn points.",
+    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 24 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1664, 100, -2663] radius 0\n• [-1672, 81, -2624] radius 3\n• [-1698, 75, -2634] radius 6\n• [-1640, 81, -2543] radius 4\n• [-1585, 81, -2573] radius 6\n• [-1655, 80, -2248] radius 6\n• [-1608, 79, -2250] radius 6\n• [-1552, 75, -2241] radius 6\n• [-1742, 75, -2555] radius 6\n• [-1777, 69, -2542] radius 6\n• [-1772, 73, -2647] radius 6\n• [-1319, 53, -2464] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Post-Processing%20Microchip",
@@ -3554,16 +3554,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-lion-master": {
-    "summary": "Lion Master drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [814, 85, -2284] radius 5",
+    "summary": "Lion Master drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [804, 26, -2316] radius 5\n• [808, 26, -2312] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LionMaster.png/100px-LionMaster.png?fedc28",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Rotten%20Flesh",
     "tutorials": []
   },
   "mob-lion-trainer": {
-    "summary": "Lion Trainer drops 1 ingredient across 4 mapped spawn points.",
-    "explanation": "Drops\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [728, 87, -2266] radius 8\n• [801, 76, -2286] radius 5\n• [740, 49, -2297] radius 8\n• [757, 41, -2299] radius 8",
+    "summary": "Lion Trainer drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [895, 30, -2328] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LionTrainer.png/100px-LionTrainer.png?814560",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Rotten%20Flesh",
@@ -3666,8 +3666,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-lunar-parasite": {
-    "summary": "Lunar Parasite drops 3 ingredients across 6 mapped spawn points.",
-    "explanation": "Drops\n• Lunar Chunk\n• Lunar Dust\n• Lunar Shard\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [941, 56, -2612] radius 1\n• [968, 58, -2639] radius 2\n• [1014, 62, -2649] radius 0\n• [1000, 75, -2594] radius 5\n• [1026, 80, -2601] radius 5\n• [1065, 69, -2636] radius 5",
+    "summary": "Lunar Parasite drops 3 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Lunar Chunk\n• Lunar Dust\n• Lunar Shard\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1002, 46, -2555] radius 4\n• [925, 35, -2590] radius 7\n• [862, 43, -2609] radius 7\n• [1049, 77, -2621] radius 8",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LunarParasite.png/100px-LunarParasite.png?248a77",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Lunar%20Chunk",
@@ -3730,16 +3730,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-luxroot-sapling": {
-    "summary": "Luxroot Sapling drops 2 ingredients across 18 mapped spawn points.",
-    "explanation": "Drops\n• Leafy Stalk\n• Luxroot Cuttings\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 18 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1150, 46, -5053] radius 45\n• [-1052, 46, -5084] radius 45\n• [-927, 46, -5011] radius 45\n• [-927, 46, -4925] radius 45\n• [-1014, 46, -4919] radius 45\n• [-1106, 46, -4923] radius 45\n• [-1108, 46, -4560] radius 45\n• [-745, 46, -4618] radius 45\n• [-823, 46, -4722] radius 45\n• [-605, 46, -4720] radius 45\n• [-717, 46, -4795] radius 45\n• [-1263, 46, -5037] radius 45",
+    "summary": "Luxroot Sapling drops 2 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Leafy Stalk\n• Luxroot Cuttings\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1063, 43, -4680] radius 5\n• [-664, 46, -4675] radius 5\n• [-811, 44, -4735] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LuxrootSapling.png/100px-LuxrootSapling.png?45834d",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Leafy%20Stalk",
     "tutorials": []
   },
   "mob-luxroot-sentinel": {
-    "summary": "Luxroot Sentinel drops 4 ingredients across 18 mapped spawn points.",
-    "explanation": "Drops\n• Alginate Dressing\n• Ironwood Chips\n• Leafy Stalk\n• Luxroot Cuttings\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 18 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1150, 46, -5053] radius 45\n• [-1052, 46, -5084] radius 45\n• [-927, 46, -5011] radius 45\n• [-927, 46, -4925] radius 45\n• [-1014, 46, -4919] radius 45\n• [-1106, 46, -4923] radius 45\n• [-1108, 46, -4560] radius 45\n• [-745, 46, -4618] radius 45\n• [-823, 46, -4722] radius 45\n• [-605, 46, -4720] radius 45\n• [-717, 46, -4795] radius 45\n• [-1263, 46, -5037] radius 45",
+    "summary": "Luxroot Sentinel drops 4 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Alginate Dressing\n• Ironwood Chips\n• Leafy Stalk\n• Luxroot Cuttings\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1063, 43, -4680] radius 5\n• [-664, 46, -4675] radius 5\n• [-811, 44, -4735] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LuxrootSentinel.png/100px-LuxrootSentinel.png?9c480e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Alginate%20Dressing",
@@ -3754,16 +3754,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-lyran-soldier": {
-    "summary": "Lyran Soldier drops 2 ingredients across 9 mapped spawn points.",
-    "explanation": "Drops\n• Fancy Pelt\n• Sharp Claw\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [800, 67, -5228] radius 5\n• [778, 61, -5245] radius 5\n• [815, 53, -5256] radius 5\n• [824, 51, -5251] radius 5\n• [832, 50, -5245] radius 5\n• [841, 47, -5236] radius 5\n• [850, 45, -5233] radius 5\n• [863, 43, -5240] radius 5\n• [869, 44, -5247] radius 5",
+    "summary": "Lyran Soldier drops 2 ingredients across 19 mapped spawn points.",
+    "explanation": "Drops\n• Fancy Pelt\n• Sharp Claw\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 19 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [143, 61, -4597] radius 7\n• [178, 75, -4559] radius 12\n• [154, 75, -4556] radius 5\n• [157, 63, -4476] radius 7\n• [222, 84, -4512] radius 15\n• [241, 100, -4514] radius 7\n• [212, 93, -4619] radius 14\n• [233, 95, -4586] radius 15\n• [250, 104, -4542] radius 15\n• [61, 45, -4694] radius 12\n• [75, 49, -4724] radius 12\n• [59, 48, -4751] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LyranSoldier.png/100px-LyranSoldier.png?97eb1b",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Fancy%20Pelt",
     "tutorials": []
   },
   "mob-lyran-veteran": {
-    "summary": "Lyran Veteran drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Fancy Pelt\n• Razor-Sharp Tooth\n• Sharp Claw\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [809, 69, -5210] radius 10\n• [786, 65, -5224] radius 13\n• [868, 44, -5229] radius 10",
+    "summary": "Lyran Veteran drops 3 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Fancy Pelt\n• Razor-Sharp Tooth\n• Sharp Claw\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [63, 44, -4432] radius 30\n• [71, 44, -4924] radius 50\n• [-94, 110, -4389] radius 20\n• [-36, 75, -4495] radius 25",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/LyranVeteran.png/100px-LyranVeteran.png?db6a55",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Fancy%20Pelt",
@@ -3826,8 +3826,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-magnetized-weird": {
-    "summary": "Magnetized Weird drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "summary": "Magnetized Weird drops 3 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Arcane Anomaly\n• Gylia Essence\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-186, 48, -5124] radius 20\n• [-73, 43, -5049] radius 15\n• [-16, 44, -5083] radius 25\n• [-7, 43, -5140] radius 38\n• [-32, 37, -5196] radius 15\n• [12, 36, -5229] radius 15\n• [8, 43, -5310] radius 15\n• [-255, 41, -5313] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MagnetizedWeird.png/100px-MagnetizedWeird.png?b6b2a6",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -3890,8 +3890,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-marksman-drone": {
-    "summary": "Marksman Drone drops 2 ingredients across 13 mapped spawn points.",
-    "explanation": "Drops\n• Fiberglass Frame\n• Linear Accelerator\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 13 unique spawn points recorded.\n• Spawn data forms 12 exact clusters.\n\nSample Coordinates\n• [-1268, 59, -3370] radius 0\n• [-1337, 74, -3365] radius 0\n• [-1575, 52, -3446] radius 0\n• [-1596, 48, -3319] radius 0\n• [-1668, 62, -3135] radius 0\n• [-1710, 90, -2701] radius 0\n• [-1768, 86, -2542] radius 0\n• [-1363, 102, -2625] radius 0\n• [-1871, 93, -2802] radius 0\n• [-1795, 90, -2727] radius 0\n• [-1475, 78, -2629] radius 0\n• [-1345, 35, -2745] radius 0",
+    "summary": "Marksman Drone drops 4 ingredients across 13 mapped spawn points.",
+    "explanation": "Drops\n• Fiberglass Frame\n• Linear Accelerator\n• Optic Fiber\n• Shorting Wire\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 13 unique spawn points recorded.\n• Spawn data forms 12 exact clusters.\n\nSample Coordinates\n• [-1268, 59, -3370] radius 0\n• [-1337, 74, -3365] radius 0\n• [-1575, 52, -3446] radius 0\n• [-1596, 48, -3319] radius 0\n• [-1668, 62, -3135] radius 0\n• [-1710, 90, -2701] radius 0\n• [-1768, 86, -2542] radius 0\n• [-1363, 102, -2625] radius 0\n• [-1871, 93, -2802] radius 0\n• [-1795, 90, -2727] radius 0\n• [-1475, 78, -2629] radius 0\n• [-1345, 35, -2745] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MarksmanDrone.png/92px-MarksmanDrone.png?4bd093",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Fiberglass%20Frame",
@@ -4090,8 +4090,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-mm-0actical-unit": {
-    "summary": "MM-0actical Unit drops 4 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Autonomous Core\n• Insulated Wiring\n• Linear Accelerator\n• Silver Bullet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1501, 75, -2530] radius 30\n• [-1796, 100, -2661] radius 0\n• [-1417, 116, -2742] radius 0\n• [-1575, 63, -3340] radius 0",
+    "summary": "MM-0actical Unit drops 5 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Autonomous Core\n• Defective Circuits\n• Insulated Wiring\n• Linear Accelerator\n• Silver Bullet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1501, 75, -2530] radius 30\n• [-1796, 100, -2661] radius 0\n• [-1417, 116, -2742] radius 0\n• [-1575, 63, -3340] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Autonomous%20Core",
@@ -4099,7 +4099,7 @@ export const MOBS_CONTENT = {
   },
   "mob-molten-archer": {
     "summary": "Molten Archer drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Melted Steel\n• Terra Steel\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1422, 68, -5604] radius 25",
+    "explanation": "Drops\n• Melted Steel\n• Terra Steel\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1389, 8, -5300] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MoltenArcher.png/100px-MoltenArcher.png?5c23c8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Melted%20Steel",
@@ -4115,7 +4115,7 @@ export const MOBS_CONTENT = {
   },
   "mob-molten-knight": {
     "summary": "Molten Knight drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Melted Steel\n• Terra Steel\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1422, 68, -5604] radius 25",
+    "explanation": "Drops\n• Melted Steel\n• Terra Steel\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1389, 8, -5300] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MoltenKnight.png/100px-MoltenKnight.png?417ca7",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Melted%20Steel",
@@ -4130,8 +4130,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-molten-man": {
-    "summary": "Molten Man drops 2 ingredients across 10 mapped spawn points.",
-    "explanation": "Drops\n• Burning Soul\n• Magmatic Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [897, 44, -5345] radius 10\n• [891, 44, -5290] radius 10\n• [887, 44, -5319] radius 5\n• [922, 35, -5418] radius 5\n• [932, 30, -5406] radius 5\n• [974, 23, -5406] radius 5\n• [986, 18, -5413] radius 5\n• [997, 40, -5309] radius 5\n• [1049, 42, -5263] radius 6\n• [1078, 40, -5311] radius 8",
+    "summary": "Molten Man drops 2 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Burning Soul\n• Magmatic Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [897, 44, -5345] radius 10\n• [891, 44, -5290] radius 10\n• [887, 44, -5319] radius 5\n• [922, 35, -5418] radius 5\n• [932, 30, -5406] radius 5\n• [974, 23, -5406] radius 5\n• [986, 18, -5413] radius 5\n• [997, 40, -5309] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MoltenMan.png/100px-MoltenMan.png?9395b8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Burning%20Soul",
@@ -4306,16 +4306,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-mutated-lutho-citizen": {
-    "summary": "Mutated Lutho Citizen drops 3 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Doom Stone\n• Sludge Parasite\n• Toxic Lumps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [894, 108, -882] radius 40\n• [1021, 125, -1053] radius 37",
+    "summary": "Mutated Lutho Citizen drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Toxic Lumps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [902, 90, -969] radius 10\n• [930, 90, -972] radius 10\n• [873, 96, -906] radius 10\n• [1065, 76, -970] radius 10\n• [1013, 93, -1048] radius 10\n• [906, 131, -999] radius 10\n• [992, 126, -1077] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/MutatedLuthoCitizen.png/100px-MutatedLuthoCitizen.png?bf7325",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Doom%20Stone",
+    "sourceUrl": "https://wynncraft.com/item/Toxic%20Lumps",
     "tutorials": []
   },
   "mob-mutineer": {
-    "summary": "Mutineer drops 2 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Conscription Letter\n• Gold Tooth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [597, 13, -2020] radius 10\n• [457, 23, -2021] radius 10\n• [446, 37, -2063] radius 7\n• [431, 28, -2022] radius 10",
+    "summary": "Mutineer drops 2 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Conscription Letter\n• Gold Tooth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [611, 9, -2061] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Mutineer.png/100px-Mutineer.png?876fd1",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Conscription%20Letter",
@@ -4338,8 +4338,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-naga-fighter": {
-    "summary": "Naga Fighter drops 1 ingredient across 8 mapped spawn points.",
-    "explanation": "Drops\n• Naga Tail\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-2030, 57, -5312] radius 45\n• [-1832, 54, -5304] radius 20\n• [-1619, 52, -5201] radius 35\n• [-1619, 55, -5201] radius 35\n• [-2126, 54, -5463] radius 45\n• [-2032, 47, -5527] radius 55\n• [-1976, 54, -5539] radius 60\n• [-1940, 56, -5364] radius 20",
+    "summary": "Naga Fighter drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Naga Tail\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-2072, 71, -5094] radius 1",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/NagaFighter.png/100px-NagaFighter.png?59e6b9",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Naga%20Tail",
@@ -4410,16 +4410,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-oasis-leech": {
-    "summary": "Oasis Leech drops 1 ingredient across 2 mapped spawn points.",
-    "explanation": "Drops\n• Spark of the Oasis\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [880, 30, -2123] radius 10\n• [981, 58, -1686] radius 6",
+    "summary": "Oasis Leech drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Spark of the Oasis\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [1178, 77, -2140] radius 15\n• [1337, 70, -1803] radius 10\n• [1328, 70, -1847] radius 10\n• [1324, 71, -1863] radius 25\n• [1408, 83, -2089] radius 20\n• [1477, 95, -2131] radius 12\n• [1401, 87, -1917] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/OasisLeech.png/100px-OasisLeech.png?4f3a33",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Spark%20of%20the%20Oasis",
     "tutorials": []
   },
   "mob-obelisk-of-inversion": {
-    "summary": "Obelisk Of Inversion drops 8 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Accursed Effigy\n• Evolving Spores\n• Hellish Cinders\n• Nova Bloom\n• Obelisk Core\n• Ritual Catalyst\n• Shadow of Ruin\n• Tenebrous Plasma\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-798, 44, -5467] radius 40",
+    "summary": "Obelisk Of Inversion drops 5 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Accursed Effigy\n• Evolving Spores\n• Nova Bloom\n• Obelisk Core\n• Shadow of Ruin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-798, 44, -5467] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ObeliskOfInversion.png/100px-ObeliskOfInversion.png?802614",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Accursed%20Effigy",
@@ -4522,16 +4522,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-overgrown-zombie": {
-    "summary": "Overgrown Zombie drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Ancient Coins\n• Rotten Flesh\n• Zombie Eye\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-438, 19, -2878] radius 3",
+    "summary": "Overgrown Zombie drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Rotten Flesh\n• Zombie Eye\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 6 exact clusters.\n\nSample Coordinates\n• [-508, 65, -719] radius 5\n• [-516, 121, -827] radius 5\n• [-603, 60, -755] radius 5\n• [-693, 72, -764] radius 5\n• [-543, 86, -972] radius 5\n• [-438, 19, -2878] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/OvergrownZombie.png/100px-OvergrownZombie.png?76e412",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Ancient%20Coins",
+    "sourceUrl": "https://wynncraft.com/item/Rotten%20Flesh",
     "tutorials": []
   },
   "mob-ozone-weird": {
     "summary": "Ozone Weird drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Atmospheric Aspect\n• Gylia Essence\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "explanation": "Drops\n• Arcane Anomaly\n• Atmospheric Aspect\n• Gylia Essence\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-378, 49, -5190] radius 20\n• [-335, 48, -5202] radius 25\n• [-331, 55, -5305] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/OzoneWeird.png/100px-OzoneWeird.png?75c400",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -4546,11 +4546,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-pathogenesis": {
-    "summary": "Pathogenesis drops 3 ingredients across 6 mapped spawn points.",
-    "explanation": "Drops\n• Doom Stone\n• Sludge Parasite\n• Vile Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [858, 119, -974] radius 0\n• [999, 96, -1055] radius 0\n• [899, 131, -994] radius 0\n• [789, 147, -1010] radius 0\n• [1064, 84, -888] radius 5\n• [1054, 99, -885] radius 3",
+    "summary": "Pathogenesis drops 1 ingredient across 6 mapped spawn points.",
+    "explanation": "Drops\n• Vile Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [858, 119, -974] radius 0\n• [999, 96, -1055] radius 0\n• [899, 131, -994] radius 0\n• [789, 147, -1010] radius 0\n• [1064, 84, -888] radius 5\n• [1054, 99, -885] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Pathogenesis.png/100px-Pathogenesis.png?f34041",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Doom%20Stone",
+    "sourceUrl": "https://wynncraft.com/item/Vile%20Stone",
     "tutorials": []
   },
   "mob-patrolling-cavalier": {
@@ -4602,8 +4602,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-penguin": {
-    "summary": "Penguin drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Large Lapis\n• Penguin Egg\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-9, 71, -850] radius 20\n• [-2, 70, -940] radius 20\n• [-11, 72, -723] radius 22\n• [-93, 70, -861] radius 22",
+    "summary": "Penguin drops 3 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Large Lapis\n• Penguin Egg\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-35, 72, -729] radius 70\n• [9, 68, -902] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Penguin.png/100px-Penguin.png?b374fe",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Large%20Lapis",
@@ -4650,8 +4650,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-phrumkin-prankster": {
-    "summary": "Phrumkin Prankster drops 3 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Ignited Faebloom\n• Leafy Stalk\n• Phrumkin Seeds\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1328, 43, -4612] radius 24\n• [-1424, 48, -4598] radius 20",
+    "summary": "Phrumkin Prankster drops 3 ingredients across 11 mapped spawn points.",
+    "explanation": "Drops\n• Ignited Faebloom\n• Leafy Stalk\n• Phrumkin Seeds\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1298, 47, -4982] radius 10\n• [-1413, 47, -4968] radius 18\n• [-1393, 47, -5008] radius 10\n• [-1362, 53, -4761] radius 7\n• [-1397, 41, -4647] radius 10\n• [-1288, 44, -4709] radius 20\n• [-1199, 55, -4718] radius 12\n• [-1217, 44, -4654] radius 14\n• [-1328, 43, -4612] radius 16\n• [-1424, 48, -4598] radius 12\n• [-1320, 44, -4506] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/PhrumkinPrankster.png/100px-PhrumkinPrankster.png?a12de6",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ignited%20Faebloom",
@@ -4706,8 +4706,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-pirate": {
-    "summary": "Pirate drops 2 ingredients across 16 mapped spawn points.",
-    "explanation": "Drops\n• Aquatic Beauty\n• Pirate Beard\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 16 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1222, 54, -3282] radius 5\n• [-1228, 54, -3276] radius 10\n• [-1242, 52, -3277] radius 5\n• [-1242, 49, -3283] radius 4\n• [-630, 42, -3140] radius 10\n• [-644, 54, -3116] radius 3\n• [-699, 53, -3081] radius 5\n• [-651, 53, -3061] radius 5\n• [-622, 53, -3075] radius 5\n• [-700, 38, -3077] radius 5\n• [-675, 38, -3081] radius 5\n• [-649, 37, -3074] radius 5",
+    "summary": "Pirate drops 2 ingredients across 13 mapped spawn points.",
+    "explanation": "Drops\n• Aquatic Beauty\n• Pirate Beard\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 13 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1200, 65, -3298] radius 0\n• [-630, 42, -3140] radius 10\n• [-644, 54, -3116] radius 3\n• [-699, 53, -3081] radius 5\n• [-651, 53, -3061] radius 5\n• [-622, 53, -3075] radius 5\n• [-700, 38, -3077] radius 5\n• [-675, 38, -3081] radius 5\n• [-649, 37, -3074] radius 5\n• [-664, 38, -3047] radius 5\n• [-640, 38, -3046] radius 5\n• [-623, 38, -3073] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/%22Pirate%22.png/100px-%22Pirate%22.png?161370",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Aquatic%20Beauty",
@@ -4754,11 +4754,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-poison-tendril": {
-    "summary": "Poison Tendril drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Doom Stone\n• Sludge Parasite\n• Viral Tentacle\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [937, 4, -979] radius 30",
+    "summary": "Poison Tendril drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Viral Tentacle\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [937, 4, -979] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/PoisonTendril.png/100px-PoisonTendril.png?22161a",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Doom%20Stone",
+    "sourceUrl": "https://wynncraft.com/item/Viral%20Tentacle",
     "tutorials": []
   },
   "mob-polar-weird": {
@@ -4866,16 +4866,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-protective-osprey": {
-    "summary": "Protective Osprey drops 1 ingredient across 4 mapped spawn points.",
-    "explanation": "Drops\n• Osprey Egg\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1524, 121, -1417] radius 5\n• [-1250, 118, -1425] radius 5\n• [-1110, 119, -1359] radius 5\n• [-1469, 101, -932] radius 5",
+    "summary": "Protective Osprey drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Osprey Egg\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1269, 140, -1006] radius 0\n• [-1363, 138, -1011] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Osprey%20Egg",
     "tutorials": []
   },
   "mob-pu-0iner-patroller": {
-    "summary": "PU-0iner Patroller drops 1 ingredient across 24 mapped spawn points.",
-    "explanation": "Drops\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 24 unique spawn points recorded.\n• Spawn data forms 12 exact clusters.\n\nSample Coordinates\n• [-1673, 64, -2665] radius 2\n• [-1890, 24, -2770] radius 2\n• [-1864, 23, -2744] radius 2\n• [-1952, 85, -3333] radius 8\n• [-1271, 27, -3206] radius 2\n• [-1247, 32, -3202] radius 2\n• [-1344, 75, -3077] radius 1\n• [-1355, 75, -3094] radius 1\n• [-1322, 44, -3057] radius 2\n• [-1424, 48, -2805] radius 0\n• [-1455, 23, -2727] radius 2\n• [-1594, 27, -2310] radius 2",
+    "summary": "PU-0iner Patroller drops 2 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1623, 40, -2454] radius 20\n• [-1619, 41, -2475] radius 20",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Repair%20Toolkit",
@@ -4970,8 +4970,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-rain-cloud-ram": {
-    "summary": "Rain Cloud Ram drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Storm Horn\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [779, 84, -4736] radius 10\n• [763, 89, -4730] radius 7\n• [760, 125, -4760] radius 4",
+    "summary": "Rain Cloud Ram drops 1 ingredient across 9 mapped spawn points.",
+    "explanation": "Drops\n• Storm Horn\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1385, 118, -4263] radius 25\n• [1323, 96, -4334] radius 20\n• [763, 45, -4565] radius 20\n• [744, 62, -4589] radius 22\n• [709, 43, -4652] radius 30\n• [733, 44, -4692] radius 30\n• [740, 81, -4797] radius 25\n• [756, 81, -4877] radius 20\n• [673, 87, -4653] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/RainCloudRam.png/100px-RainCloudRam.png?2fa2b9",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Storm%20Horn",
@@ -5034,8 +5034,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-rebel-cow": {
-    "summary": "Rebel Cow drops 1 ingredient across 8 mapped spawn points.",
-    "explanation": "Drops\n• Leather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-803, 67, -1909] radius 30\n• [923, 45, -1616] radius 1\n• [920, 45, -1619] radius 1\n• [911, 45, -1607] radius 1\n• [946, 45, -1617] radius 1\n• [968, 45, -1627] radius 1\n• [973, 45, -1624] radius 1\n• [1005, 44, -1648] radius 1",
+    "summary": "Rebel Cow drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Leather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [923, 45, -1616] radius 1\n• [920, 45, -1619] radius 1\n• [911, 45, -1607] radius 1\n• [946, 45, -1617] radius 1\n• [968, 45, -1627] radius 1\n• [973, 45, -1624] radius 1\n• [1005, 44, -1648] radius 1",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Leather",
@@ -5058,8 +5058,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-redline-weird": {
-    "summary": "Redline Weird drops 5 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Erratic Aspect\n• Gylia Essence\n• Igneous Aspect\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "summary": "Redline Weird drops 5 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Arcane Anomaly\n• Erratic Aspect\n• Gylia Essence\n• Igneous Aspect\n• Repulsive Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-186, 48, -5124] radius 20\n• [-73, 43, -5049] radius 15\n• [-16, 44, -5083] radius 25\n• [-7, 43, -5140] radius 38\n• [-32, 37, -5196] radius 15\n• [12, 36, -5229] radius 15\n• [8, 43, -5310] radius 15\n• [-255, 41, -5313] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/RedlineWeird.png/100px-RedlineWeird.png?ed5b7c",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -5083,7 +5083,7 @@ export const MOBS_CONTENT = {
   },
   "mob-rejuvenator": {
     "summary": "Rejuvenator drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-752, 52, -5474] radius 20\n• [-752, 52, -5474] radius 35\n• [-724, 52, -5501] radius 20",
+    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-730, 44, -5471] radius 8\n• [-780, 41, -5433] radius 10\n• [-710, 36, -5519] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Rejuvenator.png/100px-Rejuvenator.png?959d0f",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Foul%20Fluid",
@@ -5187,15 +5187,15 @@ export const MOBS_CONTENT = {
   },
   "mob-roaming-skeleton": {
     "summary": "Roaming Skeleton drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Decaying Skin\n• Old Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [320, 42, -1974] radius 50",
+    "explanation": "Drops\n• Decaying Skin\n• Old Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [310, 57, -1859] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/RoamingSkeleton.png/100px-RoamingSkeleton.png?f241d4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Decaying%20Skin",
     "tutorials": []
   },
   "mob-roaming-zombie": {
-    "summary": "Roaming Zombie drops 3 ingredients across 11 mapped spawn points.",
-    "explanation": "Drops\n• Decaying Skin\n• Muscle\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [507, 62, -1931] radius 4\n• [309, 68, -1830] radius 5\n• [286, 55, -1911] radius 5\n• [58, 56, -1866] radius 5\n• [160, 49, -1974] radius 5\n• [64, 50, -2065] radius 5\n• [-2, 61, -2027] radius 5\n• [373, 50, -1971] radius 5\n• [406, 43, -2023] radius 5\n• [295, 51, -1975] radius 5\n• [171, 48, -2071] radius 2",
+    "summary": "Roaming Zombie drops 3 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Decaying Skin\n• Muscle\n• Rotten Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [420, 62, -1944] radius 40\n• [82, 52, -1912] radius 60\n• [-11, 50, -2123] radius 50",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/RoamingZombie.png/100px-RoamingZombie.png?754dc1",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Decaying%20Skin",
@@ -5218,8 +5218,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-rogue-snowman": {
-    "summary": "Rogue Snowman drops 4 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Bob's Tear\n• Large Lapis\n• Snow Clump\n• Snow Heart\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-35, 72, -729] radius 70\n• [9, 68, -902] radius 70",
+    "summary": "Rogue Snowman drops 4 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Bob's Tear\n• Large Lapis\n• Snow Clump\n• Snow Heart\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/RogueSnowman.png/100px-RogueSnowman.png?939e72",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bob's%20Tear",
@@ -5394,8 +5394,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-s-3tealth-bot": {
-    "summary": "S-3tealth Bot drops 2 ingredients across 16 mapped spawn points.",
-    "explanation": "Drops\n• Enhanced Physics Microchip\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 16 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-1598, 47, -3291] radius 3\n• [-1589, 39, -3409] radius 3\n• [-1609, 40, -3402] radius 3\n• [-1561, 26, -3167] radius 20\n• [-1522, 38, -3119] radius 3\n• [-1626, 25, -3156] radius 3\n• [-1614, 25, -3164] radius 3\n• [-1623, 28, -3126] radius 3\n• [-1637, 28, -3130] radius 3\n• [-1488, 68, -3287] radius 20\n• [-1575, 135, -2464] radius 8\n• [-1809, 44, -2844] radius 8",
+    "summary": "S-3tealth Bot drops 3 ingredients across 16 mapped spawn points.",
+    "explanation": "Drops\n• Enhanced Physics Microchip\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 16 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-1598, 47, -3291] radius 3\n• [-1589, 39, -3409] radius 3\n• [-1609, 40, -3402] radius 3\n• [-1561, 26, -3167] radius 20\n• [-1522, 38, -3119] radius 3\n• [-1626, 25, -3156] radius 3\n• [-1614, 25, -3164] radius 3\n• [-1623, 28, -3126] radius 3\n• [-1637, 28, -3130] radius 3\n• [-1488, 68, -3287] radius 20\n• [-1575, 135, -2464] radius 8\n• [-1809, 44, -2844] radius 8",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Physics%20Microchip",
@@ -5450,8 +5450,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-sand-crawler": {
-    "summary": "Sand Crawler drops 2 ingredients across 8 mapped spawn points.",
-    "explanation": "Drops\n• Crawler Eye\n• Crawler Web\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 6 exact clusters.\n\nSample Coordinates\n• [1305, 80, -1918] radius 60\n• [967, 72, -2242] radius 5\n• [1090, 75, -2185] radius 5\n• [1122, 75, -2130] radius 5\n• [1190, 77, -2087] radius 5\n• [1200, 77, -1787] radius 5\n• [1047, 71, -1733] radius 5\n• [919, 67, -1773] radius 5",
+    "summary": "Sand Crawler drops 2 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Crawler Eye\n• Crawler Web\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1305, 80, -1918] radius 60\n• [1160, 76, -1847] radius 130",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SandCrawler.png/100px-SandCrawler.png?51f5d5",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Crawler%20Eye",
@@ -5482,8 +5482,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-sandy-sandpile": {
-    "summary": "Sandy Sandpile drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Desert Fossil\n• Soft Sand\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1305, 80, -1918] radius 60\n• [1001, 67, -1725] radius 40\n• [1303, 76, -1772] radius 50",
+    "summary": "Sandy Sandpile drops 2 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Desert Fossil\n• Soft Sand\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1001, 67, -1725] radius 40\n• [1303, 76, -1772] radius 50",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SandySandpile.png/100px-SandySandpile.png?1f9fb1",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Desert%20Fossil",
@@ -5498,16 +5498,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-savage-hound": {
-    "summary": "Savage Hound drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Infernal Flesh\n• Rotten Teeth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1337, 160, -5152] radius 20",
+    "summary": "Savage Hound drops 2 ingredients across 12 mapped spawn points.",
+    "explanation": "Drops\n• Infernal Flesh\n• Rotten Teeth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1231, 151, -5379] radius 20\n• [1252, 149, -5354] radius 20\n• [1273, 166, -5377] radius 20\n• [1285, 146, -5348] radius 25\n• [1308, 158, -5345] radius 20\n• [1315, 147, -5316] radius 10\n• [1299, 144, -5304] radius 10\n• [1299, 151, -5234] radius 10\n• [1363, 141, -5116] radius 15\n• [1398, 144, -5123] radius 12\n• [1402, 144, -5141] radius 12\n• [1412, 144, -5164] radius 12",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SavageHound.png/100px-SavageHound.png?f697cc",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Infernal%20Flesh",
     "tutorials": []
   },
   "mob-savannah-ocelot": {
-    "summary": "Savannah Ocelot drops 2 ingredients across 11 mapped spawn points.",
-    "explanation": "Drops\n• Ocelot Pelt\n• Ocelot Tail\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [743, 75, -1737] radius 5\n• [732, 76, -1844] radius 5\n• [670, 77, -1925] radius 5\n• [783, 72, -2014] radius 5\n• [788, 72, -1957] radius 5\n• [813, 73, -1833] radius 5\n• [833, 73, -1719] radius 5\n• [725, 71, -1669] radius 5\n• [600, 82, -1798] radius 20\n• [799, 69, -1991] radius 15\n• [787, 73, -1927] radius 20",
+    "summary": "Savannah Ocelot drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Ocelot Pelt\n• Ocelot Tail\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [668, 81, -1889] radius 30\n• [769, 76, -1791] radius 30\n• [778, 79, -1718] radius 20\n• [805, 74, -2077] radius 30\n• [735, 76, -1763] radius 30\n• [845, 71, -1757] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SavannahOcelot%28Lv15%29.png/100px-SavannahOcelot%28Lv15%29.png?ca46c7",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ocelot%20Pelt",
@@ -5530,8 +5530,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-scarab": {
-    "summary": "Scarab drops 2 ingredients across 7 mapped spawn points.",
-    "explanation": "Drops\n• Mashed Insect\n• Scarab Husk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [967, 72, -2242] radius 5\n• [1090, 75, -2185] radius 5\n• [1122, 75, -2130] radius 5\n• [1190, 77, -2087] radius 5\n• [1200, 77, -1787] radius 5\n• [1047, 71, -1733] radius 5\n• [919, 67, -1773] radius 5",
+    "summary": "Scarab drops 2 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Mashed Insect\n• Scarab Husk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1001, 67, -1725] radius 40\n• [1303, 76, -1772] radius 50",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Scarab.png/100px-Scarab.png?aedf60",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Mashed%20Insect",
@@ -5619,15 +5619,15 @@ export const MOBS_CONTENT = {
   },
   "mob-sentient-polypore": {
     "summary": "Sentient Polypore drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Dried Gill\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [724, 25, -1599] radius 10",
+    "explanation": "Drops\n• Dried Gill\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [692, 29, -1630] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SentientPolypore.png/100px-SentientPolypore.png?3cf82e",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dried%20Gill",
     "tutorials": []
   },
   "mob-sergeant-at-arms": {
-    "summary": "Sergeant at Arms drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Bloodstained Steel\n• Torn Fabric\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1928, 32, -1473] radius 7",
+    "summary": "Sergeant at Arms drops 2 ingredients across 7 mapped spawn points.",
+    "explanation": "Drops\n• Bloodstained Steel\n• Torn Fabric\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 6 exact clusters.\n\nSample Coordinates\n• [-1800, 12, -1193] radius 6\n• [-1921, 16, -1217] radius 5\n• [-2062, 20, -1224] radius 5\n• [-1765, 29, -1504] radius 4\n• [-1665, 25, -1381] radius 6\n• [-1806, 13, -1197] radius 4\n• [-1725, 30, -1106] radius 4",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bloodstained%20Steel",
@@ -5659,7 +5659,7 @@ export const MOBS_CONTENT = {
   },
   "mob-shineridge-orc-appraiser": {
     "summary": "Shineridge Orc Appraiser drops 6 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1619, 46, -4635] radius 12",
+    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1617, 49, -4611] radius 24",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Archaic%20Medallion",
@@ -5667,7 +5667,7 @@ export const MOBS_CONTENT = {
   },
   "mob-shineridge-orc-barterer": {
     "summary": "Shineridge Orc Barterer drops 6 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1619, 46, -4635] radius 12",
+    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1617, 49, -4611] radius 24",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Archaic%20Medallion",
@@ -5675,7 +5675,7 @@ export const MOBS_CONTENT = {
   },
   "mob-shineridge-orc-jewelsetter": {
     "summary": "Shineridge Orc Jewelsetter drops 6 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1619, 46, -4635] radius 12",
+    "explanation": "Drops\n• Archaic Medallion\n• Chipped Quartz\n• Orc Eye\n• Orc Teeth\n• Pure Quartz\n• Stretched Rawhide\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1617, 49, -4611] radius 24",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Archaic%20Medallion",
@@ -5722,8 +5722,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-skien-s-bomber": {
-    "summary": "Skien's Bomber drops 3 ingredients across 9 mapped spawn points.",
-    "explanation": "Drops\n• Broken Steel Blade\n• Broken Steel Hook\n• Corroded Chunk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [306, 63, -3523] radius 1\n• [349, 55, -3594] radius 1\n• [369, 49, -3610] radius 1\n• [393, 44, -3626] radius 1\n• [502, 33, -3593] radius 4\n• [413, 36, -3404] radius 1\n• [500, 34, -3492] radius 1\n• [414, 35, -3403] radius 1\n• [380, 64, -3574] radius 1",
+    "summary": "Skien's Bomber drops 3 ingredients across 10 mapped spawn points.",
+    "explanation": "Drops\n• Broken Steel Blade\n• Broken Steel Hook\n• Corroded Chunk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [468, 40, -3533] radius 10\n• [422, 42, -3517] radius 15\n• [398, 54, -3485] radius 15\n• [382, 53, -3480] radius 15\n• [348, 58, -3467] radius 15\n• [351, 59, -3496] radius 15\n• [378, 63, -3523] radius 10\n• [383, 71, -3517] radius 10\n• [371, 79, -3529] radius 10\n• [385, 79, -3526] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Skien%27sBomber.png/100px-Skien%27sBomber.png?a4aa37",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Broken%20Steel%20Blade",
@@ -5738,8 +5738,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-skien-s-elite": {
-    "summary": "Skien's Elite drops 3 ingredients across 9 mapped spawn points.",
-    "explanation": "Drops\n• Broken Steel Blade\n• Broken Steel Hook\n• Corroded Chunk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [468, 40, -3533] radius 10\n• [422, 42, -3517] radius 15\n• [398, 54, -3485] radius 15\n• [382, 53, -3480] radius 15\n• [348, 58, -3467] radius 15\n• [351, 59, -3496] radius 15\n• [385, 50, -3523] radius 5\n• [369, 50, -3525] radius 5\n• [363, 50, -3544] radius 5",
+    "summary": "Skien's Elite drops 3 ingredients across 10 mapped spawn points.",
+    "explanation": "Drops\n• Broken Steel Blade\n• Broken Steel Hook\n• Corroded Chunk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [468, 40, -3533] radius 10\n• [422, 42, -3517] radius 15\n• [398, 54, -3485] radius 15\n• [382, 53, -3480] radius 15\n• [348, 58, -3467] radius 15\n• [351, 59, -3496] radius 15\n• [378, 63, -3523] radius 10\n• [383, 71, -3517] radius 10\n• [371, 79, -3529] radius 10\n• [385, 79, -3526] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Skien%27sElite.png/100px-Skien%27sElite.png?d07d46",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Broken%20Steel%20Blade",
@@ -5810,16 +5810,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-sky-dragonling": {
-    "summary": "Sky Dragonling drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1239, 48, -4349] radius 15\n• [1251, 64, -4386] radius 16\n• [1242, 82, -4425] radius 20",
+    "summary": "Sky Dragonling drops 3 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Dragon Aura\n• Dragonling Egg\n• Dragonling Scale\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1375, 94, -4474] radius 20\n• [931, 86, -4665] radius 20\n• [893, 70, -4680] radius 20\n• [851, 63, -4694] radius 20\n• [857, 63, -4603] radius 20\n• [851, 83, -4615] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SkyDragonling.png/100px-SkyDragonling.png?626640",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dragon%20Aura",
     "tutorials": []
   },
   "mob-sky-snail": {
-    "summary": "Sky Snail drops 1 ingredient across 1 mapped spawn point.",
-    "explanation": "Drops\n• Sky Snail Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [996, 160, -4844] radius 35",
+    "summary": "Sky Snail drops 1 ingredient across 5 mapped spawn points.",
+    "explanation": "Drops\n• Sky Snail Shell\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1051, 138, -4908] radius 25\n• [1077, 133, -4905] radius 25\n• [946, 101, -4989] radius 25\n• [920, 119, -4889] radius 45\n• [929, 169, -4793] radius 45",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SkySnail.png/100px-SkySnail.png?6babf2",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Sky%20Snail%20Shell",
@@ -5882,8 +5882,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-snow-owl": {
-    "summary": "Snow Owl drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Large Lapis\n• Owl Feather\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [148, 72, -986] radius 20\n• [127, 70, -921] radius 20\n• [219, 74, -736] radius 22\n• [61, 67, -959] radius 16",
+    "summary": "Snow Owl drops 3 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Large Lapis\n• Owl Feather\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SnowOwl.png/100px-SnowOwl.png?b3b2d8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Large%20Lapis",
@@ -5898,8 +5898,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-snow-bear": {
-    "summary": "Snow-Bear drops 2 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-35, 72, -729] radius 70\n• [9, 68, -902] radius 70",
+    "summary": "Snow-Bear drops 2 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Large Lapis\n• Snow Clump\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Snow-Bear.png/100px-Snow-Bear.png?e7a325",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Large%20Lapis",
@@ -5938,16 +5938,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-spewer": {
-    "summary": "Spewer drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Acidic Remains\n• Doom Stone\n• Sludge Parasite\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [1014, 80, -887] radius 8\n• [929, 74, -848] radius 6\n• [1010, 126, -1109] radius 10\n• [1100, 77, -952] radius 5",
+    "summary": "Spewer drops 1 ingredient across 4 mapped spawn points.",
+    "explanation": "Drops\n• Acidic Remains\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [1014, 80, -887] radius 8\n• [929, 74, -848] radius 6\n• [1010, 126, -1109] radius 10\n• [1100, 77, -952] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Spewer.png/100px-Spewer.png?b7bdbb",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Acidic%20Remains",
     "tutorials": []
   },
   "mob-spined-devil": {
-    "summary": "Spined Devil drops 1 ingredient across 4 mapped spawn points.",
-    "explanation": "Drops\n• Demonic Blood\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [893, 63, -4691] radius 5\n• [890, 72, -4655] radius 0\n• [836, 63, -4599] radius 5\n• [868, 54, -4600] radius 5",
+    "summary": "Spined Devil drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Demonic Blood\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1289, 121, -4462] radius 5",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SpinedDevil.png/100px-SpinedDevil.png?daea16",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Demonic%20Blood",
@@ -5994,8 +5994,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-spore-launcher": {
-    "summary": "Spore Launcher drops 1 ingredient across 4 mapped spawn points.",
-    "explanation": "Drops\n• Toxic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [731, 25, -1602] radius 20\n• [765, 28, -1563] radius 20\n• [699, 40, -1586] radius 20\n• [730, 29, -1541] radius 20",
+    "summary": "Spore Launcher drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Toxic Spores\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [692, 29, -1630] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SporeLauncher.png/100px-SporeLauncher.png?69df03",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Toxic%20Spores",
@@ -6050,8 +6050,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-steppe-lurker": {
-    "summary": "Steppe-Lurker drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Glimmering Coin\n• Worn Coin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [600, 82, -1798] radius 20\n• [799, 69, -1991] radius 15\n• [787, 73, -1927] radius 20",
+    "summary": "Steppe-Lurker drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Glimmering Coin\n• Worn Coin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [668, 81, -1889] radius 30\n• [769, 76, -1791] radius 30\n• [778, 79, -1718] radius 20\n• [805, 74, -2077] radius 30\n• [735, 76, -1763] radius 30\n• [845, 71, -1757] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/SteppeLurker.png/100px-SteppeLurker.png?e1ae07",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Glimmering%20Coin",
@@ -6139,7 +6139,7 @@ export const MOBS_CONTENT = {
   },
   "mob-straggler": {
     "summary": "Straggler drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-752, 52, -5474] radius 20\n• [-752, 52, -5474] radius 35\n• [-724, 52, -5501] radius 20",
+    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-730, 44, -5471] radius 8\n• [-780, 41, -5433] radius 10\n• [-710, 36, -5519] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Straggler.png/100px-Straggler.png?f8756f",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Foul%20Fluid",
@@ -6258,8 +6258,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-t-5lusive-surveillance-camera": {
-    "summary": "T-5lusive Surveillance Camera drops 6 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• 7-Yottabyte Storage Component\n• Autonomous Core\n• Enhanced Pathfinding Microchip\n• Incremental Mapping Module\n• Insulated Wiring\n• Optic Lens\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1568, 150, -2582] radius 250",
+    "summary": "T-5lusive Surveillance Camera drops 9 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• 7-Yottabyte Storage Component\n• Autonomous Core\n• Defective Circuits\n• Enhanced Pathfinding Microchip\n• Incremental Mapping Module\n• Insulated Wiring\n• Optic Fiber\n• Optic Lens\n• Shorting Wire\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1568, 150, -2582] radius 250",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/7-Yottabyte%20Storage%20Component",
@@ -6402,8 +6402,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-thunder-charged-goat": {
-    "summary": "Thunder-Charged Goat drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Storm Horn\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [779, 84, -4736] radius 10\n• [763, 89, -4730] radius 7\n• [760, 125, -4760] radius 4",
+    "summary": "Thunder-Charged Goat drops 1 ingredient across 9 mapped spawn points.",
+    "explanation": "Drops\n• Storm Horn\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1385, 118, -4263] radius 25\n• [1323, 96, -4334] radius 20\n• [763, 45, -4565] radius 20\n• [744, 62, -4589] radius 22\n• [709, 43, -4652] radius 30\n• [733, 44, -4692] radius 30\n• [740, 81, -4797] radius 25\n• [756, 81, -4877] radius 20\n• [673, 87, -4653] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Thunder-ChargedGoat.png/100px-Thunder-ChargedGoat.png?3aff3c",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Storm%20Horn",
@@ -6506,24 +6506,24 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-toxxulous-ripper": {
-    "summary": "Toxxulous Ripper drops 4 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Calcified Ligament\n• Doom Stone\n• Sludge Parasite\n• Toxxulous Ripper’s Legs\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [894, 108, -882] radius 40\n• [1021, 125, -1053] radius 37",
+    "summary": "Toxxulous Ripper drops 2 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Calcified Ligament\n• Toxxulous Ripper’s Legs\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [821, 123, -911] radius 0\n• [898, 94, -994] radius 0\n• [974, 128, -1045] radius 10\n• [957, 90, -1049] radius 0\n• [877, 77, -803] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Calcified%20Ligament",
     "tutorials": []
   },
   "mob-trained-lion-cub": {
-    "summary": "Trained Lion Cub drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Lion Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [746, 85, -2302] radius 8\n• [817, 87, -2266] radius 7\n• [797, 29, -2307] radius 7",
+    "summary": "Trained Lion Cub drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Lion Fang\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [895, 30, -2328] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/TrainedLionCub%28Lv30%29.png/100px-TrainedLionCub%28Lv30%29.png?dee810",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Lion%20Fang",
     "tutorials": []
   },
   "mob-trash-scarab": {
-    "summary": "Trash Scarab drops 1 ingredient across 17 mapped spawn points.",
-    "explanation": "Drops\n• Meal Scraps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 17 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1843, 44, -816] radius 1\n• [-1990, 47, -915] radius 2\n• [-1820, 35, -728] radius 1\n• [-1775, 23, -683] radius 1\n• [-1767, 21, -717] radius 1\n• [-1721, 26, -663] radius 1\n• [-1722, 30, -635] radius 1\n• [-1978, 27, -643] radius 1\n• [-2053, 34, -604] radius 1\n• [-2159, 35, -630] radius 1\n• [-2228, 44, -680] radius 1\n• [-2225, 44, -678] radius 1",
+    "summary": "Trash Scarab drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Meal Scraps\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1773, 61, -846] radius 2\n• [-1775, 60, -845] radius 2",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Meal%20Scraps",
@@ -6618,8 +6618,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-troll-splinterbone": {
-    "summary": "Troll Splinterbone drops 1 ingredient across 7 mapped spawn points.",
-    "explanation": "Drops\n• Troll Hair\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [841, 46, -5376] radius 5\n• [844, 44, -5347] radius 5\n• [764, 45, -5313] radius 5\n• [752, 47, -5377] radius 5\n• [749, 46, -5352] radius 5\n• [744, 45, -5332] radius 5\n• [758, 45, -5328] radius 5",
+    "summary": "Troll Splinterbone drops 1 ingredient across 25 mapped spawn points.",
+    "explanation": "Drops\n• Troll Hair\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 25 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [516, 28, -5016] radius 15\n• [533, 30, -4987] radius 20\n• [522, 29, -5125] radius 6\n• [518, 29, -5144] radius 6\n• [503, 28, -5144] radius 5\n• [579, 28, -5073] radius 5\n• [551, 30, -5099] radius 15\n• [573, 28, -5105] radius 10\n• [581, 28, -5078] radius 10\n• [553, 27, -5059] radius 10\n• [501, 28, -4984] radius 5\n• [419, 32, -5311] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/TrollSplinterbone.png/100px-TrollSplinterbone.png?365c4d",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Troll%20Hair",
@@ -6698,40 +6698,40 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-u-0ervant-bot": {
-    "summary": "U-0ervant Bot drops 1 ingredient across 5 mapped spawn points.",
-    "explanation": "Drops\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1727, 78, -2563] radius 0\n• [-1910, 40, -3146] radius 10\n• [-1932, 40, -3158] radius 10\n• [-1267, 48, -3373] radius 0\n• [-1210, 62, -3301] radius 0",
+    "summary": "U-0ervant Bot drops 2 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1727, 78, -2563] radius 0\n• [-1910, 40, -3146] radius 10\n• [-1932, 40, -3158] radius 10\n• [-1267, 48, -3373] radius 0\n• [-1210, 62, -3301] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Repair%20Toolkit",
     "tutorials": []
   },
   "mob-u-0iner-bot": {
-    "summary": "U-0iner Bot drops 3 ingredients across 51 mapped spawn points.",
-    "explanation": "Drops\n• Enhanced Pathfinding Microchip\n• Gunpowder\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 51 unique spawn points recorded.\n• Spawn data forms 13 exact clusters.\n\nSample Coordinates\n• [-1673, 64, -2665] radius 8\n• [-1873, 23, -2764] radius 8\n• [-1885, 22, -2752] radius 8\n• [-1890, 24, -2770] radius 8\n• [-1864, 23, -2744] radius 8\n• [-1972, 82, -3285] radius 8\n• [-1952, 85, -3333] radius 8\n• [-1930, 84, -3308] radius 8\n• [-1971, 83, -3289] radius 8\n• [-1247, 32, -3202] radius 8\n• [-1261, 33, -3222] radius 8\n• [-1271, 27, -3206] radius 8",
+    "summary": "U-0iner Bot drops 4 ingredients across 51 mapped spawn points.",
+    "explanation": "Drops\n• Enhanced Pathfinding Microchip\n• Gunpowder\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 51 unique spawn points recorded.\n• Spawn data forms 13 exact clusters.\n\nSample Coordinates\n• [-1673, 64, -2665] radius 8\n• [-1873, 23, -2764] radius 8\n• [-1885, 22, -2752] radius 8\n• [-1890, 24, -2770] radius 8\n• [-1864, 23, -2744] radius 8\n• [-1972, 82, -3285] radius 8\n• [-1952, 85, -3333] radius 8\n• [-1930, 84, -3308] radius 8\n• [-1971, 83, -3289] radius 8\n• [-1247, 32, -3202] radius 8\n• [-1261, 33, -3222] radius 8\n• [-1271, 27, -3206] radius 8",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Pathfinding%20Microchip",
     "tutorials": []
   },
   "mob-u-0lockbot": {
-    "summary": "U-0lockBot drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Enhanced Potential Microchip\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1739, 65, -2460] radius 1",
+    "summary": "U-0lockBot drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Enhanced Potential Microchip\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1739, 65, -2460] radius 1",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Potential%20Microchip",
     "tutorials": []
   },
   "mob-u-45tabot": {
-    "summary": "U-45tabot drops 4 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Autonomous Core\n• Hydrofluoric Acid\n• Insulated Wiring\n• Plasteel Plating\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1737, 75, -2650] radius 180\n• [-1496, 75, -2529] radius 220",
+    "summary": "U-45tabot drops 6 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Autonomous Core\n• Defective Circuits\n• Hydrofluoric Acid\n• Insulated Wiring\n• Plasteel Plating\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1737, 75, -2650] radius 180\n• [-1496, 75, -2529] radius 220",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Autonomous%20Core",
     "tutorials": []
   },
   "mob-u-4epaired-bot": {
-    "summary": "U-4epaired Bot drops 2 ingredients across 29 mapped spawn points.",
-    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 29 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1474, 33, -2314] radius 0\n• [-1474, 33, -2295] radius 0\n• [-1495, 33, -2329] radius 0\n• [-1513, 33, -2334] radius 0\n• [-1556, 16, -2275] radius 0\n• [-1571, 16, -2275] radius 0\n• [-1478, 33, -2264] radius 0\n• [-1456, 33, -2251] radius 0\n• [-1474, 33, -2306] radius 0\n• [-1491, 33, -2330] radius 0\n• [-1502, 19, -2269] radius 0\n• [-1525, 19, -2265] radius 0",
+    "summary": "U-4epaired Bot drops 3 ingredients across 29 mapped spawn points.",
+    "explanation": "Drops\n• Enhanced Post-Processing Microchip\n• Repair Toolkit\n• Robot Antenna\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 29 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1474, 33, -2314] radius 0\n• [-1474, 33, -2295] radius 0\n• [-1495, 33, -2329] radius 0\n• [-1513, 33, -2334] radius 0\n• [-1556, 16, -2275] radius 0\n• [-1571, 16, -2275] radius 0\n• [-1478, 33, -2264] radius 0\n• [-1456, 33, -2251] radius 0\n• [-1474, 33, -2306] radius 0\n• [-1491, 33, -2330] radius 0\n• [-1502, 19, -2269] radius 0\n• [-1525, 19, -2265] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Enhanced%20Post-Processing%20Microchip",
@@ -6754,8 +6754,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-umbral-sentinel": {
-    "summary": "Umbral Sentinel drops 2 ingredients across 9 mapped spawn points.",
-    "explanation": "Drops\n• Contorted Stone\n• Ominous Pearl\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [799, 99, -844] radius 8\n• [822, 99, -827] radius 6\n• [794, 84, -800] radius 6\n• [678, 99, -833] radius 3\n• [634, 60, -857] radius 6\n• [574, 26, -805] radius 6\n• [561, 16, -867] radius 4\n• [513, 113, -876] radius 4\n• [488, 104, -822] radius 4",
+    "summary": "Umbral Sentinel drops 2 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Contorted Stone\n• Ominous Pearl\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [531, 69, -481] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/UmbralSentinel.png/100px-UmbralSentinel.png?132ed8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Contorted%20Stone",
@@ -6763,7 +6763,7 @@ export const MOBS_CONTENT = {
   },
   "mob-undead-commander": {
     "summary": "Undead Commander drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Aged Medallion\n• Bone Meal\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [320, 42, -1974] radius 50",
+    "explanation": "Drops\n• Aged Medallion\n• Bone Meal\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [310, 57, -1859] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/UndeadCommander.png/100px-UndeadCommander.png?a16bf8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Aged%20Medallion",
@@ -6794,8 +6794,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-valley-wanderer": {
-    "summary": "Valley Wanderer drops 3 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Bone Ash\n• Drained Bone\n• Warped Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-267, 66, -1306] radius 30\n• [-220, 79, -1216] radius 18\n• [-101, 79, -1072] radius 30",
+    "summary": "Valley Wanderer drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Bone Ash\n• Drained Bone\n• Warped Skin\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-120, 70, -1199] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ValleyWanderer.png/100px-ValleyWanderer.png?97c306",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Bone%20Ash",
@@ -6803,7 +6803,7 @@ export const MOBS_CONTENT = {
   },
   "mob-vampire-bat": {
     "summary": "Vampire Bat drops 2 ingredients across 5 mapped spawn points.",
-    "explanation": "Drops\n• Ancient Coins\n• Ibjub Fruit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-792, 61, -610] radius 5\n• [-787, 53, -594] radius 5\n• [-782, 48, -580] radius 5\n• [-771, 42, -567] radius 5\n• [-754, 35, -568] radius 5",
+    "explanation": "Drops\n• Ancient Coins\n• Ibjub Fruit\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-765, 67, -604] radius 4\n• [-757, 65, -600] radius 4\n• [-752, 64, -605] radius 4\n• [-757, 64, -619] radius 4\n• [-770, 67, -627] radius 4",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/VampireBat.png/100px-VampireBat.png?f00fcc",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Ancient%20Coins",
@@ -6843,7 +6843,7 @@ export const MOBS_CONTENT = {
   },
   "mob-vortexian-voidgap": {
     "summary": "Vortexian Voidgap drops 7 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Dernic Parasite\n• Expelled Shrapnel\n• Gaze of Darkness\n• Glow Bulb Seeds\n• Olmic Artifact\n• Portal Rift\n• Vortexian Event Horizon\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1198, 74, -1029] radius 85",
+    "explanation": "Drops\n• Dernic Parasite\n• Expelled Shrapnel\n• Gaze of Darkness\n• Glow Bulb Seeds\n• Olmic Artifact\n• Portal Rift\n• Vortexian Event Horizon\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1198, 132, -1115] radius 35",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/VortexianVoidgap.png/100px-VortexianVoidgap.png?bb27b6",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Dernic%20Parasite",
@@ -6986,8 +6986,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-watery-sludge": {
-    "summary": "Watery Sludge drops 8 ingredients across 11 mapped spawn points.",
-    "explanation": "Drops\n• Coagulated Clot\n• Gelatinous Slime Chunk\n• Putrid Gunk\n• River Clay\n• Sticky Fern\n• Thick Mud\n• Viscous Slime\n• Waterlogged Branch\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 11 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1748, 18, -5552] radius 5\n• [-1712, 10, -5471] radius 6\n• [-1724, 10, -5450] radius 6\n• [-1763, 9, -5478] radius 6\n• [-1748, 15, -5459] radius 6\n• [-1779, 28, -5571] radius 6\n• [-1780, 22, -5548] radius 8\n• [-1717, 10, -5459] radius 6\n• [-1714, 10, -5482] radius 6\n• [-1757, 10, -5490] radius 6\n• [-1743, 20, -5468] radius 8",
+    "summary": "Watery Sludge drops 7 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Coagulated Clot\n• Putrid Gunk\n• River Clay\n• Sticky Fern\n• Thick Mud\n• Viscous Slime\n• Waterlogged Branch\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1779, 28, -5571] radius 6\n• [-1780, 22, -5548] radius 8\n• [-1717, 10, -5459] radius 6\n• [-1714, 10, -5482] radius 6\n• [-1757, 10, -5490] radius 6",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Coagulated%20Clot",
@@ -7026,8 +7026,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-weak-zombie": {
-    "summary": "Weak Zombie drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Pigman Meat\n• Rotten Flesh\n• Sturdy Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1008, 80, -1572] radius 10\n• [-645, 70, -1736] radius 50\n• [-872, 52, -1920] radius 60\n• [-521, 64, -1799] radius 210",
+    "summary": "Weak Zombie drops 3 ingredients across 2 mapped spawn points.",
+    "explanation": "Drops\n• Pigman Meat\n• Rotten Flesh\n• Sturdy Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1008, 80, -1572] radius 10\n• [-581, 68, -1547] radius 20",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/WeakZombie%28EmeraldTrail%29.png/100px-WeakZombie%28EmeraldTrail%29.png?1d86d4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Pigman%20Meat",
@@ -7035,7 +7035,7 @@ export const MOBS_CONTENT = {
   },
   "mob-weather-weird": {
     "summary": "Weather Weird drops 7 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Arcane Anomaly\n• Atmospheric Aspect\n• Gylia Essence\n• Overload Aspect\n• Sentient Water\n• Soggy Stone\n• Wintery Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-115, 38, -5395] radius 8\n• [-86, 42, -5375] radius 15\n• [-33, 33, -5346] radius 15",
+    "explanation": "Drops\n• Arcane Anomaly\n• Atmospheric Aspect\n• Gylia Essence\n• Overload Aspect\n• Sentient Water\n• Soggy Stone\n• Wintery Aspect\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-378, 49, -5190] radius 20\n• [-335, 48, -5202] radius 25\n• [-331, 55, -5305] radius 30",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/WeatherWeird.png/100px-WeatherWeird.png?73cde3",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Arcane%20Anomaly",
@@ -7082,8 +7082,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-wild-hound": {
-    "summary": "Wild Hound drops 2 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Infernal Flesh\n• Rotten Teeth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1337, 160, -5152] radius 20",
+    "summary": "Wild Hound drops 2 ingredients across 12 mapped spawn points.",
+    "explanation": "Drops\n• Infernal Flesh\n• Rotten Teeth\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [1231, 151, -5379] radius 20\n• [1252, 149, -5354] radius 20\n• [1273, 166, -5377] radius 20\n• [1285, 146, -5348] radius 25\n• [1308, 158, -5345] radius 20\n• [1315, 147, -5316] radius 10\n• [1299, 144, -5304] radius 10\n• [1299, 151, -5234] radius 10\n• [1363, 141, -5116] radius 15\n• [1398, 144, -5123] radius 12\n• [1402, 144, -5141] radius 12\n• [1412, 144, -5164] radius 12",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/WildHound.png/100px-WildHound.png?2581b8",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Infernal%20Flesh",
@@ -7122,8 +7122,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-wildered-miner": {
-    "summary": "Wildered Miner drops 3 ingredients across 1 mapped spawn point.",
-    "explanation": "Drops\n• Blighted Skull\n• Forgotten Pickaxe\n• Sought-After Ore\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [710, 50, -611] radius 3",
+    "summary": "Wildered Miner drops 3 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Blighted Skull\n• Forgotten Pickaxe\n• Sought-After Ore\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [710, 50, -611] radius 3\n• [707, 50, -612] radius 3\n• [714, 50, -609] radius 3\n• [704, 50, -613] radius 3\n• [708, 50, -611] radius 3",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/WilderedMiner.png/100px-WilderedMiner.png?9b4e7f",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Blighted%20Skull",
@@ -7138,24 +7138,24 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-wings-knight": {
-    "summary": "Wings Knight drops 3 ingredients across 6 mapped spawn points.",
-    "explanation": "Drops\n• Butterfly Buckler\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1072, 90, -1150] radius 0\n• [-1402, 103, -1037] radius 0\n• [-1385, 103, -1037] radius 0\n• [-1430, 106, -996] radius 0\n• [-1430, 106, -1013] radius 0\n• [-2230, 42, -453] radius 0",
+    "summary": "Wings Knight drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Butterfly Buckler\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1158, 86, -944] radius 0",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/WingsKnight%28Lv125%29.png/100px-WingsKnight%28Lv125%29.png?995b3b",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Butterfly%20Buckler",
     "tutorials": []
   },
   "mob-wings-sentinel": {
-    "summary": "Wings Sentinel drops 2 ingredients across 10 mapped spawn points.",
-    "explanation": "Drops\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-2150, 55, -1659] radius 0\n• [-2150, 55, -1669] radius 0\n• [-1080, 89, -1142] radius 0\n• [-1067, 90, -1159] radius 0\n• [-1395, 105, -1006] radius 0\n• [-1406, 105, -1017] radius 0\n• [-1365, 97, -1087] radius 0\n• [-1372, 97, -1087] radius 0\n• [-1365, 97, -1092] radius 0\n• [-1372, 97, -1092] radius 0",
+    "summary": "Wings Sentinel drops 2 ingredients across 12 mapped spawn points.",
+    "explanation": "Drops\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1132, 87, -956] radius 0\n• [-1157, 92, -951] radius 0\n• [-1162, 92, -948] radius 0\n• [-1167, 92, -945] radius 0\n• [-1080, 89, -1142] radius 0\n• [-1067, 90, -1159] radius 0\n• [-1395, 105, -1006] radius 0\n• [-1406, 105, -1017] radius 0\n• [-1365, 97, -1087] radius 0\n• [-1372, 97, -1087] radius 0\n• [-1365, 97, -1092] radius 0\n• [-1372, 97, -1092] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Noble%20Ribbon",
     "tutorials": []
   },
   "mob-wings-suppressor": {
-    "summary": "Wings Suppressor drops 2 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-2126, 55, -1669] radius 0\n• [-2126, 55, -1659] radius 0",
+    "summary": "Wings Suppressor drops 2 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Noble Ribbon\n• Winged Helmet\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1169, 92, -949] radius 0",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Noble%20Ribbon",
@@ -7211,15 +7211,15 @@ export const MOBS_CONTENT = {
   },
   "mob-writher": {
     "summary": "Writher drops 2 ingredients across 3 mapped spawn points.",
-    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-752, 52, -5474] radius 20\n• [-752, 52, -5474] radius 35\n• [-724, 52, -5501] radius 20",
+    "explanation": "Drops\n• Foul Fluid\n• Rancid Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-730, 44, -5471] radius 8\n• [-780, 41, -5433] radius 10\n• [-710, 36, -5519] radius 10",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Writher.png/100px-Writher.png?a124c9",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Foul%20Fluid",
     "tutorials": []
   },
   "mob-ww-10avager-automaton": {
-    "summary": "WW-10avager Automaton drops 3 ingredients across 4 mapped spawn points.",
-    "explanation": "Drops\n• Autonomous Core\n• Fiberglass Frame\n• Insulated Wiring\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1562, 113, -2318] radius 0\n• [-1310, 68, -3239] radius 60\n• [-1588, 40, -3388] radius 60\n• [-1595, 78, -2696] radius 60",
+    "summary": "WW-10avager Automaton drops 5 ingredients across 4 mapped spawn points.",
+    "explanation": "Drops\n• Autonomous Core\n• Defective Circuits\n• Fiberglass Frame\n• Insulated Wiring\n• Overheated Processor\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 4 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-1562, 113, -2318] radius 0\n• [-1310, 68, -3239] radius 60\n• [-1588, 40, -3388] radius 60\n• [-1595, 78, -2696] radius 60",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Autonomous%20Core",
@@ -7274,8 +7274,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-yeti": {
-    "summary": "Yeti drops 6 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Flashfrost\n• Large Lapis\n• Snow Clump\n• Soul Stone\n• Ursine Claw\n• Yeti Fur\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-35, 72, -729] radius 70\n• [9, 68, -902] radius 70",
+    "summary": "Yeti drops 6 ingredients across 3 mapped spawn points.",
+    "explanation": "Drops\n• Flashfrost\n• Large Lapis\n• Snow Clump\n• Soul Stone\n• Ursine Claw\n• Yeti Fur\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [181, 74, -700] radius 70\n• [36, 68, -673] radius 45\n• [246, 76, -839] radius 70",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Yeti.png/100px-Yeti.png?e642c4",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Flashfrost",
@@ -7290,8 +7290,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-young-avos-soldier": {
-    "summary": "Young Avos Soldier drops 1 ingredient across 9 mapped spawn points.",
-    "explanation": "Drops\n• Remedial Paste\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-1816, 134, -3076] radius 12\n• [-1826, 117, -3123] radius 5\n• [-1885, 117, -3179] radius 10\n• [-1803, 108, -3276] radius 10\n• [-1953, 132, -3255] radius 10\n• [-1950, 155, -3298] radius 10\n• [-1887, 142, -3353] radius 10\n• [-1821, 145, -3353] radius 10\n• [-1747, 133, -3378] radius 10",
+    "summary": "Young Avos Soldier drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Remedial Paste\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1713, 53, -3229] radius 4\n• [-1766, 64, -3299] radius 4\n• [-1769, 71, -3180] radius 4\n• [-1795, 68, -3204] radius 4\n• [-1792, 67, -3226] radius 4\n• [-1794, 79, -3156] radius 4\n• [-1788, 87, -3129] radius 16",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/YoungAvosSoldier.png/100px-YoungAvosSoldier.png?5e9703",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Remedial%20Paste",
@@ -7314,16 +7314,16 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-zombie": {
-    "summary": "Zombie drops 3 ingredients across 26 mapped spawn points.",
-    "explanation": "Drops\n• Rotten Flesh\n• Sturdy Flesh\n• Undead Heart\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 26 unique spawn points recorded.\n• Spawn data forms 10 exact clusters.\n\nSample Coordinates\n• [-4, 61, -2030] radius 35\n• [-280, 82, -1757] radius 35\n• [901, 81, -1539] radius 35\n• [-645, 70, -1736] radius 50\n• [-872, 52, -1920] radius 60\n• [-521, 64, -1799] radius 210\n• [-79, 65, -1461] radius 30\n• [-59, 65, -1635] radius 30\n• [82, 66, -1818] radius 7\n• [369, 67, -1435] radius 15\n• [377, 67, -1457] radius 15\n• [469, 65, -1460] radius 20",
+    "summary": "Zombie drops 3 ingredients across 23 mapped spawn points.",
+    "explanation": "Drops\n• Rotten Flesh\n• Sturdy Flesh\n• Undead Heart\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 23 unique spawn points recorded.\n• Spawn data forms 9 exact clusters.\n\nSample Coordinates\n• [256, 70, -1714] radius 7\n• [-645, 70, -1736] radius 50\n• [-872, 52, -1920] radius 60\n• [-521, 64, -1799] radius 210\n• [-79, 65, -1461] radius 30\n• [78, 64, -1621] radius 5\n• [82, 66, -1818] radius 7\n• [369, 67, -1435] radius 15\n• [377, 67, -1457] radius 15\n• [469, 65, -1460] radius 20\n• [362, 82, -1358] radius 20\n• [119, 68, -1465] radius 15",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/Zombie%28Lv10%29.png/100px-Zombie%28Lv10%29.png?726950",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Rotten%20Flesh",
     "tutorials": []
   },
   "mob-zombie-archer": {
-    "summary": "Zombie Archer drops 1 ingredient across 12 mapped spawn points.",
-    "explanation": "Drops\n• Strong Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 12 unique spawn points recorded.\n• Spawn data forms 12 exact clusters.\n\nSample Coordinates\n• [-564, 67, -1682] radius 5\n• [-681, 67, -1681] radius 5\n• [-625, 80, -1785] radius 5\n• [-459, 69, -1732] radius 5\n• [-476, 67, -1511] radius 5\n• [-782, 71, -1451] radius 5\n• [-906, 64, -1829] radius 5\n• [-849, 46, -1990] radius 5\n• [-693, 51, -1979] radius 5\n• [-618, 54, -1978] radius 5\n• [-429, 55, -1904] radius 5\n• [-732, 66, -1752] radius 5",
+    "summary": "Zombie Archer drops 1 ingredient across 2 mapped spawn points.",
+    "explanation": "Drops\n• Strong Flesh\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-851, 62, -1813] radius 50\n• [-612, 67, -1729] radius 60",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ZombieArcher%28Lv4%29.png/100px-ZombieArcher%28Lv4%29.png?771824",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Strong%20Flesh",
@@ -7354,8 +7354,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-zombie-grook": {
-    "summary": "Zombie Grook drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Thin Quill\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-645, 70, -1736] radius 50\n• [-872, 52, -1920] radius 60\n• [-521, 64, -1799] radius 210",
+    "summary": "Zombie Grook drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Thin Quill\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-441, 67, -1747] radius 40",
     "coverImage": "https://wynncraft.wiki.gg/images/thumb/ZombieGrook.png/100px-ZombieGrook.png?866cb1",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Thin%20Quill",
@@ -7418,11 +7418,11 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-dead-pirate": {
-    "summary": "Dead Pirate drops 1 ingredient across 3 mapped spawn points.",
-    "explanation": "Drops\n• Massive Anchor\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 3 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [733, 60, -3785] radius 10\n• [731, 37, -3762] radius 10\n• [731, 34, -3762] radius 9",
+    "summary": "Dead Pirate drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Bone Meal\n• Massive Anchor\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [733, 60, -3785] radius 10\n• [731, 37, -3762] radius 10\n• [731, 34, -3762] radius 9\n• [-632, 30, -3208] radius 0\n• [-630, 27, -3193] radius 0\n• [-633, 25, -3207] radius 0",
     "coverImage": "",
     "gallery": [],
-    "sourceUrl": "https://wynncraft.com/item/Massive%20Anchor",
+    "sourceUrl": "https://wynncraft.com/item/Bone%20Meal",
     "tutorials": []
   },
   "mob-rotten-deckhand": {
@@ -7466,8 +7466,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-failing-ln-72": {
-    "summary": "Failing LN-72 drops 5 ingredients across 14 mapped spawn points.",
-    "explanation": "Drops\n• Defective Circuits\n• Optic Fiber\n• Overheated Processor\n• Robot Antenna\n• Shorting Wire\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 14 unique spawn points recorded.\n• Spawn data forms 12 exact clusters.\n\nSample Coordinates\n• [-1490, 93, -2292] radius 0\n• [-1497, 19, -2268] radius 0\n• [-1677, 101, -2241] radius 0\n• [-1358, 108, -2511] radius 0\n• [-1443, 41, -3399] radius 10\n• [-2064, 81, -3311] radius 0\n• [-1307, 68, -3346] radius 0\n• [-1395, 36, -3392] radius 0\n• [-1582, 125, -2317] radius 0\n• [-1514, 38, -2852] radius 1\n• [-1357, 36, -2641] radius 1\n• [-1356, 72, -2343] radius 1",
+    "summary": "Failing LN-72 drops 1 ingredient across 5 mapped spawn points.",
+    "explanation": "Drops\n• Defective Circuits\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 5 exact clusters.\n\nSample Coordinates\n• [-1514, 38, -2852] radius 1\n• [-1357, 36, -2641] radius 1\n• [-1356, 72, -2343] radius 1\n• [-1763, 66, -2392] radius 1\n• [-1639, 137, -2454] radius 1",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Defective%20Circuits",
@@ -7490,8 +7490,8 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-kandrekk-archwraith": {
-    "summary": "Kandrekk Archwraith drops 6 ingredients across 2 mapped spawn points.",
-    "explanation": "Drops\n• Evolving Spores\n• Hellish Cinders\n• Nova Bloom\n• Ritual Catalyst\n• Shadow of Ruin\n• Tenebrous Plasma\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 2 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-730, 45, -5510] radius 80\n• [-750, 46, -5175] radius 100",
+    "summary": "Kandrekk Archwraith drops 6 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Evolving Spores\n• Hellish Cinders\n• Nova Bloom\n• Ritual Catalyst\n• Shadow of Ruin\n• Tenebrous Plasma\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-798, 44, -5467] radius 40",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Evolving%20Spores",
@@ -7610,11 +7610,131 @@ export const MOBS_CONTENT = {
     "tutorials": []
   },
   "mob-scratching-harpy": {
-    "summary": "Scratching Harpy drops 1 ingredient across 48 mapped spawn points.",
-    "explanation": "Drops\n• Harpy Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 48 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [593, 30, -5196] radius 5\n• [609, 26, -5227] radius 10\n• [582, 29, -5251] radius 5\n• [592, 33, -5286] radius 5\n• [580, 29, -5317] radius 5\n• [561, 32, -5292] radius 5\n• [564, 32, -5278] radius 5\n• [624, 42, -5158] radius 5\n• [566, 79, -5188] radius 5\n• [555, 79, -5202] radius 5\n• [546, 78, -5216] radius 5\n• [540, 78, -5235] radius 5",
+    "summary": "Scratching Harpy drops 1 ingredient across 30 mapped spawn points.",
+    "explanation": "Drops\n• Harpy Bone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 30 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [349, 57, -4433] radius 8\n• [361, 55, -4447] radius 10\n• [383, 59, -4505] radius 8\n• [381, 57, -4489] radius 7\n• [345, 88, -4526] radius 5\n• [364, 84, -4527] radius 8\n• [375, 76, -4510] radius 5\n• [370, 68, -4485] radius 9\n• [374, 30, -4919] radius 5\n• [393, 35, -4940] radius 5\n• [408, 43, -4955] radius 5\n• [419, 46, -4969] radius 5",
     "coverImage": "",
     "gallery": [],
     "sourceUrl": "https://wynncraft.com/item/Harpy%20Bone",
+    "tutorials": []
+  },
+  "mob-abyssal-knight": {
+    "summary": "Abyssal Knight drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Black Steel\n• Decaying Heart\n• Essence Of Dusk\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1152, 84, -5620] radius 2",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Black%20Steel",
+    "tutorials": []
+  },
+  "mob-bob-the-zombie": {
+    "summary": "Bob the Zombie drops 2 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Bob's Tear\n• Royal Cake Slice\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-841, 67, -1574] radius 40",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Bob's%20Tear",
+    "tutorials": []
+  },
+  "mob-citadel-hwacha": {
+    "summary": "Citadel Hwacha drops 1 ingredient across 7 mapped spawn points.",
+    "explanation": "Drops\n• Rapid-Fire Mechanism\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 7 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1692, 170, -911] radius 0\n• [-1709, 170, -881] radius 0\n• [-1728, 170, -862] radius 0\n• [-1726, 170, -817] radius 0\n• [-1710, 170, -795] radius 0\n• [-1578, 170, -907] radius 0\n• [-1618, 170, -922] radius 0",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Rapid-Fire%20Mechanism",
+    "tutorials": []
+  },
+  "mob-crab": {
+    "summary": "Crab drops 2 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Coastal Sand\n• Fresh Water\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 3 exact clusters.\n\nSample Coordinates\n• [-737, 35, -2015] radius 7\n• [-704, 34, -2035] radius 7\n• [-670, 35, -2049] radius 7\n• [-754, 35, -2125] radius 20\n• [-446, 35, -2063] radius 10\n• [-368, 35, -2118] radius 20",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Coastal%20Sand",
+    "tutorials": []
+  },
+  "mob-goldring-swimmer": {
+    "summary": "Goldring Swimmer drops 3 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Fish Scales\n• Gylia Essence\n• Soggy Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-140, 10, -5327] radius 30\n• [-78, 10, -5292] radius 30\n• [-120, 10, -5172] radius 30\n• [-149, 10, -5210] radius 30\n• [-84, 12, -5224] radius 25",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Fish%20Scales",
+    "tutorials": []
+  },
+  "mob-kipchak-grenadier": {
+    "summary": "Kipchak Grenadier drops 2 ingredients across 8 mapped spawn points.",
+    "explanation": "Drops\n• Crumpled Propaganda\n• High Explosive\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 8 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1510, 131, -763] radius 15\n• [-1549, 132, -708] radius 10\n• [-1626, 128, -783] radius 30\n• [-1688, 129, -860] radius 25\n• [-1689, 135, -946] radius 30\n• [-1587, 129, -888] radius 10\n• [-1658, 129, -878] radius 5\n• [-1750, 131, -779] radius 10",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Crumpled%20Propaganda",
+    "tutorials": []
+  },
+  "mob-little-swimmer": {
+    "summary": "Little Swimmer drops 3 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Fish Scales\n• Gylia Essence\n• Soggy Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-140, 10, -5327] radius 30\n• [-78, 10, -5292] radius 30\n• [-120, 10, -5172] radius 30\n• [-149, 10, -5210] radius 30\n• [-84, 12, -5224] radius 25",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Fish%20Scales",
+    "tutorials": []
+  },
+  "mob-ln-7ar-machine": {
+    "summary": "LN-7ar Machine drops 5 ingredients across 9 mapped spawn points.",
+    "explanation": "Drops\n• Defective Circuits\n• Optic Fiber\n• Overheated Processor\n• Robot Antenna\n• Shorting Wire\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 9 unique spawn points recorded.\n• Spawn data forms 7 exact clusters.\n\nSample Coordinates\n• [-1490, 93, -2292] radius 0\n• [-1497, 19, -2268] radius 0\n• [-1677, 101, -2241] radius 0\n• [-1358, 108, -2511] radius 0\n• [-1443, 41, -3399] radius 10\n• [-2064, 81, -3311] radius 0\n• [-1307, 68, -3346] radius 0\n• [-1395, 36, -3392] radius 0\n• [-1582, 125, -2317] radius 0",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Defective%20Circuits",
+    "tutorials": []
+  },
+  "mob-redfin-swimmer": {
+    "summary": "Redfin Swimmer drops 3 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Fish Scales\n• Gylia Essence\n• Soggy Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-140, 10, -5327] radius 30\n• [-78, 10, -5292] radius 30\n• [-120, 10, -5172] radius 30\n• [-149, 10, -5210] radius 30\n• [-84, 12, -5224] radius 25",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Fish%20Scales",
+    "tutorials": []
+  },
+  "mob-sheep": {
+    "summary": "Sheep drops 3 ingredients across 1 mapped spawn point.",
+    "explanation": "Drops\n• Pink Wool\n• Wool\n• Wooly Armour\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [367, 67, -1602] radius 10",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Pink%20Wool",
+    "tutorials": []
+  },
+  "mob-silver-conure": {
+    "summary": "Silver Conure drops 1 ingredient across 10 mapped spawn points.",
+    "explanation": "Drops\n• Silver Feather\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 10 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [1195, 137, -4526] radius 20\n• [1204, 141, -4600] radius 20\n• [1203, 131, -4684] radius 20\n• [1331, 153, -4576] radius 20\n• [1390, 157, -4528] radius 30\n• [1270, 122, -4798] radius 30\n• [1206, 152, -4857] radius 30\n• [1206, 152, -4857] radius 40\n• [1398, 114, -4616] radius 20\n• [1250, 152, -4576] radius 20",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Silver%20Feather",
+    "tutorials": []
+  },
+  "mob-stingy-swimmer": {
+    "summary": "Stingy Swimmer drops 3 ingredients across 5 mapped spawn points.",
+    "explanation": "Drops\n• Fish Scales\n• Gylia Essence\n• Soggy Stone\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 5 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-140, 10, -5327] radius 30\n• [-78, 10, -5292] radius 30\n• [-120, 10, -5172] radius 30\n• [-149, 10, -5210] radius 30\n• [-84, 12, -5224] radius 25",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Fish%20Scales",
+    "tutorials": []
+  },
+  "mob-treant-sorcerer": {
+    "summary": "Treant Sorcerer drops 8 ingredients across 6 mapped spawn points.",
+    "explanation": "Drops\n• Flashfrost\n• Large Lapis\n• Pykrete\n• Rotten Log\n• Snow Clump\n• Soul Stone\n• Ursine Claw\n• Wood Shavings\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 6 unique spawn points recorded.\n• Spawn data forms 4 exact clusters.\n\nSample Coordinates\n• [-35, 72, -729] radius 60\n• [9, 68, -902] radius 60\n• [77, 68, -497] radius 60\n• [-195, 23, -414] radius 100\n• [181, 74, -700] radius 60\n• [36, 68, -673] radius 60",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Flashfrost",
+    "tutorials": []
+  },
+  "mob-tunnelling-ice-worm": {
+    "summary": "Tunnelling Ice Worm drops 1 ingredient across 1 mapped spawn point.",
+    "explanation": "Drops\n• Jagged Rime\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 1 unique spawn points recorded.\n• Spawn data forms 1 exact cluster.\n\nSample Coordinates\n• [-1020, 88, -1442] radius 0",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Jagged%20Rime",
+    "tutorials": []
+  },
+  "mob-wary-avos": {
+    "summary": "Wary Avos drops 2 ingredients across 14 mapped spawn points.",
+    "explanation": "Drops\n• Remedial Paste\n• Throbbing Avos Heart\n\nSpawn Data\n• Exact spawn coordinates pulled from official ingredient drop data.\n• 14 unique spawn points recorded.\n• Spawn data forms 2 exact clusters.\n\nSample Coordinates\n• [-1882, 124, -3120] radius 10\n• [-1886, 121, -3144] radius 10\n• [-1883, 115, -3178] radius 10\n• [-1792, 82, -3139] radius 10\n• [-1786, 88, -3119] radius 10\n• [-1795, 67, -3189] radius 20\n• [-1767, 63, -3205] radius 20\n• [-1804, 108, -3277] radius 10\n• [-1914, 135, -3340] radius 10\n• [-1956, 133, -3352] radius 8\n• [-1744, 132, -3372] radius 10\n• [-1658, 146, -3332] radius 8",
+    "coverImage": "",
+    "gallery": [],
+    "sourceUrl": "https://wynncraft.com/item/Remedial%20Paste",
     "tutorials": []
   }
 };

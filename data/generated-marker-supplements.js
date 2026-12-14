@@ -2,84 +2,6 @@
 
 export const GENERATED_MARKER_SUPPLEMENTS = [
   {
-    "id": "live-mini_quests-slay-angels-1005--4790",
-    "title": "Slay Angels",
-    "category": "mini_quests",
-    "region": "Sky Islands",
-    "description": "Slay Angels is a level 98 mini-quest in Sky Islands. Requirement: Obtain 25 Holy Powders. XP: 2,580,600.",
-    "tags": [
-      "mini-quests",
-      "official-map",
-      "wiki-refresh"
-    ],
-    "sourceUrl": "https://wynncraft.wiki.gg/wiki/Quests#Mini-Quests",
-    "position": {
-      "world": {
-        "x": 1005,
-        "z": -4790
-      }
-    }
-  },
-  {
-    "id": "live-caves-drone-s-retreat-235--5423",
-    "title": "Drone's Retreat",
-    "category": "caves",
-    "region": "Canyon of the Lost",
-    "description": "Drone's Retreat is a Normal cave in Canyon of the Lost. Suggested level: 80.",
-    "tags": [
-      "caves",
-      "official-map",
-      "wiki-refresh"
-    ],
-    "sourceUrl": "https://wynncraft.wiki.gg/wiki/Drone's_Retreat",
-    "position": {
-      "world": {
-        "x": 235,
-        "z": -5423
-      }
-    }
-  },
-  {
-    "id": "live-caves-cave-near-tower-of-ascension-430-303--430--303",
-    "title": "Cave near Tower of Ascension (-430, -303)",
-    "category": "caves",
-    "region": "Tower of Ascension",
-    "description": "Official Wynncraft cave entrance at [-430, 34, -303]. The current wiki cave table does not expose a matching named row, so the authoritative coordinate is retained for coverage and flagged for naming review.",
-    "tags": [
-      "caves",
-      "official-map",
-      "wiki-refresh",
-      "needs-name-review"
-    ],
-    "sourceUrl": "https://docs.wynncraft.com/modules/map/list-map-markers",
-    "position": {
-      "world": {
-        "x": -430,
-        "z": -303
-      }
-    }
-  },
-  {
-    "id": "live-caves-cave-near-lava-springs-735-1689-735--1689",
-    "title": "Cave near Lava Springs (735, -1689)",
-    "category": "caves",
-    "region": "Lava Springs",
-    "description": "Official Wynncraft cave entrance at [735, 67, -1689]. The current wiki cave table does not expose a matching named row, so the authoritative coordinate is retained for coverage and flagged for naming review.",
-    "tags": [
-      "caves",
-      "official-map",
-      "wiki-refresh",
-      "needs-name-review"
-    ],
-    "sourceUrl": "https://docs.wynncraft.com/modules/map/list-map-markers",
-    "position": {
-      "world": {
-        "x": 735,
-        "z": -1689
-      }
-    }
-  },
-  {
     "id": "live-caves-cave-near-gylia-fisherman-camp-13-5107--13--5107",
     "title": "Cave near Gylia Fisherman Camp (-13, -5107)",
     "category": "caves",
@@ -115,6 +37,65 @@ export const GENERATED_MARKER_SUPPLEMENTS = [
       "world": {
         "x": -568,
         "z": -609
+      }
+    }
+  },
+  {
+    "id": "live-caves-drone-s-retreat-235--5423",
+    "title": "Drone's Retreat",
+    "category": "caves",
+    "region": "Canyon of the Lost",
+    "description": "Drone's Retreat is a Normal cave in Canyon of the Lost. Suggested level: 80.",
+    "tags": [
+      "caves",
+      "official-map",
+      "wiki-refresh"
+    ],
+    "sourceUrl": "https://wynncraft.wiki.gg/wiki/Drone's_Retreat",
+    "position": {
+      "world": {
+        "x": 235,
+        "z": -5423
+      }
+    }
+  },
+  {
+    "id": "live-caves-cave-near-lava-springs-735-1689-735--1689",
+    "title": "Cave near Lava Springs (735, -1689)",
+    "category": "caves",
+    "region": "Lava Springs",
+    "description": "Official Wynncraft cave entrance at [735, 67, -1689]. The current wiki cave table does not expose a matching named row, so the authoritative coordinate is retained for coverage and flagged for naming review.",
+    "tags": [
+      "caves",
+      "official-map",
+      "wiki-refresh",
+      "needs-name-review"
+    ],
+    "sourceUrl": "https://docs.wynncraft.com/modules/map/list-map-markers",
+    "position": {
+      "world": {
+        "x": 735,
+        "z": -1689
+      }
+    }
+  },
+  {
+    "id": "live-caves-cave-near-tower-of-ascension-430-303--430--303",
+    "title": "Cave near Tower of Ascension (-430, -303)",
+    "category": "caves",
+    "region": "Tower of Ascension",
+    "description": "Official Wynncraft cave entrance at [-430, 34, -303]. The current wiki cave table does not expose a matching named row, so the authoritative coordinate is retained for coverage and flagged for naming review.",
+    "tags": [
+      "caves",
+      "official-map",
+      "wiki-refresh",
+      "needs-name-review"
+    ],
+    "sourceUrl": "https://docs.wynncraft.com/modules/map/list-map-markers",
+    "position": {
+      "world": {
+        "x": -430,
+        "z": -303
       }
     }
   },
@@ -441,6 +422,25 @@ export const GENERATED_MARKER_SUPPLEMENTS = [
       "world": {
         "x": -1524,
         "z": -738
+      }
+    }
+  },
+  {
+    "id": "live-mini_quests-slay-angels-1005--4790",
+    "title": "Slay Angels",
+    "category": "mini_quests",
+    "region": "Sky Islands",
+    "description": "Slay Angels is a level 98 mini-quest in Sky Islands. Requirement: Obtain 25 Holy Powders. XP: 2,580,600.",
+    "tags": [
+      "mini-quests",
+      "official-map",
+      "wiki-refresh"
+    ],
+    "sourceUrl": "https://wynncraft.wiki.gg/wiki/Quests#Mini-Quests",
+    "position": {
+      "world": {
+        "x": 1005,
+        "z": -4790
       }
     }
   }
